@@ -1,0 +1,85 @@
+{
+  "courses": [
+    {
+      "id": "bch103", "code": "BCH 103", "title": "Biochemical Fundamentals of Life", "title_ar": "الأسس الكيميائية الحيوية للحياة",
+      "description": "Elements and chemical bonds, water and buffers, functional groups of biomolecules, and the structure of the cell.",
+      "color": "#0d9488", "sort_order": 1, "source_pdf": "فاينل كيح 103.pdf",
+      "lectures": [
+        { "number": 1, "title": "Elements and Chemical Bonds", "page_start": 1, "page_end": 78 },
+        { "number": 2, "title": "Water & Buffers", "page_start": 79, "page_end": 122 },
+        { "number": 3, "title": "Functional Groups", "page_start": 123, "page_end": 160 },
+        { "number": 4, "title": "The Cell (Part I)", "page_start": 161, "page_end": 200 },
+        { "number": 5, "title": "The Cell (Part II): Nucleus, Chromatin & Organelles", "page_start": 201, "page_end": 259 }
+      ]
+    },
+    {
+      "id": "bch202", "code": "BCH 202", "title": "General Biochemistry", "title_ar": "الكيمياء الحيوية العامة",
+      "description": "Composition of living matter, carbohydrates, lipids, nucleic acids, hormones and vitamins.",
+      "color": "#2563eb", "sort_order": 2, "source_pdf": "فاينل كيح 202.pdf",
+      "lectures": [
+        { "number": 1, "title": "The Composition of the Living Matter", "page_start": 1, "page_end": 28 },
+        { "number": 2, "title": "Carbohydrates: Monosaccharides", "page_start": 29, "page_end": 77 },
+        { "number": 3, "title": "Carbohydrates (Cont.): Disaccharides & Oligosaccharides", "page_start": 78, "page_end": 111 },
+        { "number": 4, "title": "Carbohydrates: Polysaccharides & Intro to CHO Metabolism", "page_start": 112, "page_end": 184 },
+        { "number": 5, "title": "Lipids", "page_start": 185, "page_end": 225 },
+        { "number": 6, "title": "Nucleic Acids", "page_start": 226, "page_end": 283 },
+        { "number": 7, "title": "Hormones", "page_start": 284, "page_end": 302 },
+        { "number": 8, "title": "Vitamins", "page_start": 303, "page_end": 311 }
+      ]
+    },
+    {
+      "id": "mic140", "code": "MIC 140", "title": "General Microbiology", "title_ar": "الأحياء الدقيقة العامة",
+      "description": "Principles and history of microbiology, microscopes, microbial cell structure, nutrition, growth, classification, diversity, viruses, antimicrobials and immunology.",
+      "color": "#c2410c", "sort_order": 3, "source_pdf": "فاينل حدق 140.pdf",
+      "lectures": [
+        { "number": 2, "title": "Principles of Microbiology (Part 1)", "page_start": 1, "page_end": 15 },
+        { "number": 3, "title": "Principles of Microbiology (Part 2)", "page_start": 16, "page_end": 35 },
+        { "number": 4, "title": "History of Microbiology (Part 1)", "page_start": 36, "page_end": 49 },
+        { "number": 5, "title": "History of Microbiology (Part 2)", "page_start": 50, "page_end": 58 },
+        { "number": 6, "title": "Microscopes", "page_start": 59, "page_end": 76 },
+        { "number": 7, "title": "Microbial Cell Structure: Eukaryotes", "page_start": 77, "page_end": 104 },
+        { "number": 8, "title": "Microbial Cell Structure: Prokaryotes 1", "page_start": 105, "page_end": 122 },
+        { "number": 9, "title": "Microbial Cell Structure: Prokaryotes 2", "page_start": 123, "page_end": 145 },
+        { "number": 10, "title": "Nutrition and Cell Chemistry", "page_start": 146, "page_end": 156 },
+        { "number": 11, "title": "Microbial Growth (Part 1)", "page_start": 157, "page_end": 167 },
+        { "number": 12, "title": "Microbial Growth (Part 2)", "page_start": 168, "page_end": 186 },
+        { "number": 13, "title": "Microbial Classification", "page_start": 187, "page_end": 200 },
+        { "number": 14, "title": "Microbial Diversity and Groups (Part 1)", "page_start": 201, "page_end": 213 },
+        { "number": 15, "title": "Microbial Diversity and Groups (Part 2)", "page_start": 214, "page_end": 230 },
+        { "number": 16, "title": "Viruses", "page_start": 231, "page_end": 240 },
+        { "number": 17, "title": "Antimicrobial Agents and Immunology", "page_start": 241, "page_end": 254 }
+      ]
+    },
+    {
+      "id": "zoo103", "code": "ZOO 103", "title": "Principles of General Zoology", "title_ar": "مبادئ علم الحيوان العام",
+      "description": "Biomolecules, the cell, cell division, genetics, nucleic acids, animal tissues, animal classification, comparative anatomy and animal physiology.",
+      "color": "#7c3aed", "sort_order": 4, "source_pdf": "فاينل حين 103.pdf",
+      "lectures": [
+        { "number": 1, "title": "Introduction to Zoology", "page_start": 1, "page_end": 6 },
+        { "number": 2, "title": "Bio-molecules", "page_start": 7, "page_end": 21 },
+        { "number": 3, "title": "The Cell: Cell Theory, Prokaryotes & Eukaryotes", "page_start": 22, "page_end": 39 },
+        { "number": 4, "title": "The Cell: Organelles", "page_start": 40, "page_end": 54 },
+        { "number": 5, "title": "The Cell: Cytoskeleton & Cell Surfaces", "page_start": 55, "page_end": 67 },
+        { "number": 6, "title": "Cell Division: Mitosis", "page_start": 68, "page_end": 80 },
+        { "number": 7, "title": "Cell Division: Meiosis", "page_start": 81, "page_end": 89 },
+        { "number": 8, "title": "Genetics: Mendel and the Gene Idea", "page_start": 90, "page_end": 105 },
+        { "number": 9, "title": "Genetics (Cont.)", "page_start": 106, "page_end": 120 },
+        { "number": 10, "title": "Nucleic Acids (DNA & RNA)", "page_start": 121, "page_end": 133 },
+        { "number": 11, "title": "Animal Tissues: Epithelial Tissue", "page_start": 134, "page_end": 145 },
+        { "number": 12, "title": "Animal Tissues: Connective, Muscle & Nervous Tissue", "page_start": 146, "page_end": 157 },
+        { "number": 13, "title": "Animal Classification: Taxonomy", "page_start": 158, "page_end": 170 },
+        { "number": 14, "title": "Animal Classification: Kingdoms & Protista", "page_start": 171, "page_end": 185 },
+        { "number": 15, "title": "Animal Classification: Sponges, Cnidarians & Flatworms", "page_start": 186, "page_end": 199 },
+        { "number": 16, "title": "Animal Classification: Invertebrates", "page_start": 200, "page_end": 209 },
+        { "number": 17, "title": "Animal Classification: Arthropods", "page_start": 210, "page_end": 224 },
+        { "number": 18, "title": "Animal Classification: Chordates, Fishes & Amphibians", "page_start": 225, "page_end": 237 },
+        { "number": 19, "title": "Animal Classification: Reptiles, Birds & Mammals", "page_start": 238, "page_end": 254 },
+        { "number": 20, "title": "Comparative Anatomy", "page_start": 255, "page_end": 273 },
+        { "number": 21, "title": "Animal Physiology: Organ Systems & Homeostasis", "page_start": 274, "page_end": 282 },
+        { "number": 22, "title": "Animal Physiology: Nutrition", "page_start": 283, "page_end": 291 },
+        { "number": 23, "title": "Animal Physiology: Metabolism", "page_start": 292, "page_end": 301 },
+        { "number": 24, "title": "Animal Physiology: Structure and Function of Blood", "page_start": 302, "page_end": 312 }
+      ]
+    }
+  ]
+}

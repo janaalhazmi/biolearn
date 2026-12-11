@@ -1,0 +1,1556 @@
+[
+{
+"page": 1,
+"title": "Chapter 1:",
+"text": "Chapter 1: Elements and Chemical bonds BCH 103 Biochemical Fundamentals of Life OMOQJOMOR Prepared by Dr. Ibrahim Aldobiyan",
+"not_required": false
+},
+{
+"page": 2,
+"title": "Course Objectives",
+"text": "Course Objectives - Distinguish the chemical concepts of biochemistry (chemical bonds, functional groups, equilibrium, and energy). -معرفة المبادئ الكيميائية للكيمياء الحيوية( ،الروابط المجموعات،الوظيفية االتزان والطاقة). - Structure, characteristics and properties of water. -م عرفة تركيب وخصائص الماء. - Buffer composition and their role in the biological system. -فهم تركيب المحاليل المنظمة ودورها في األنظمة الحيوية. - Understand the cell structure, classification, and the function of organelles. -فهم تركيب،الخلية تصنيفها ووظائف العضيات. - Gain knowledge about the biomolecules and their assembly to macromolecules. -اكتساب المعرفة الخاصة بالجزيئات الحيوية وارتباطها لت كوين الجزيئات الكبيرة.",
+"not_required": false
+},
+{
+"page": 3,
+"title": "Useful References",
+"text": "Useful References Lehninger: Principles of Biochemistry by DL. Nelson and MI. Cox (latest edition) Biochemistry. by D. Voet and J. Voet (latest edition) Biochemistry by J.M. Berg, J.L. Tymoczko, G.J. Gatto, L. Stryer (latest edition)",
+"not_required": false
+},
+{
+"page": 4,
+"title": "What is Biochemistry?",
+"text": "What is Biochemistry? Biochemistry is the chemistry of the living cell. • It describes in molecular terms the structures, mechanisms, function and chemical processes shared by all living organisms. • It provides fundamental understanding of the molecular basis for the function of living things. • It provides a broad understanding of the molecular basis of life. • It explains what goes wrong to produce a disease. Examples: • The chemical structures of biomolecules. • Interactions leading to formation of supermacro-molecules , cells, multi-cellular tissues, and organisms. • Bioenergetics of the reactions in the cell. • Storage and transmission of information. • Chemical changes during reproduction, aging, and death of cells. • Regulation of chemical reactions inside living cells.",
+"not_required": false
+},
+{
+"page": 5,
+"title": "Learning goals",
+"text": "Learning goals • Distinguishing features of living organisms • Structure and function of the parts of the cell • Roles of small and large biomolecules • Energy transformation in living organisms • Regulation of metabolism and catalysis • Coding of genetic information in DNA • Role of mutations and selection in evolution",
+"not_required": false
+},
+{
+"page": 6,
+"title": "Principal Areas of Biochemistry",
+"text": "Principal Areas of Biochemistry • Structure-function relationship: • Structural Chemistry for proteins, carbohydrates, DNA/RNA, lipids, and every other component in the cell. • Functions of these components • Relationship between structure and function. • Metabolism: • Catabolism: Pathways of chemical reactions leading to the breakdown of molecules • Anabolism: pathways of chemical reactions leading to synthesis of molecules. • Bioenergetics of reaction as well as management of cellular Energy. • Cellular communication • Storage, transmission, and expression of genetic information • DNA replication and protein synthesis. • Cell-cell communication & interaction • Signal transduction",
+"not_required": false
+},
+{
+"page": 7,
+"title": "History of biochemistry",
+"text": "History of biochemistry NUOU Wohler synthesized urea from ammonium cyanate 1897 Buchner : in-vitro experiment with cell extracts. 1926 Sumner crystallized urease. 1944 Avery, MacLeod, and McCarty showed DNA to be the agent of genetic transformation. 1953 Watson and Crick proposed the double helix for DNA 1959 3-D structure of hemoglobin 1966 Genetic codes unveiled. 1937 Krebs elucidated the citric acid cycle. NH4CNO CO(NH2)2 Woehler Inorganic organic 1869 Miescher isolated nucleic acids. NVOR The glyclolytic pathway revealed PCR & Recombinant DNA 1970 1990 Gene Therapy File:Friedrich Miescher.jpg",
+"not_required": false
+},
+{
+"page": 8,
+"title": "Recent advancements since the 2000’s",
+"text": "Recent advancements since the 2000’s Completion of the Human Genome Project 2003 CRISPR-Cas9 Gene editing technology 2012 AlphaFold Protein structure prediction Nobel Prize 2024 2022",
+"not_required": false
+},
+{
+"page": 9,
+"title": "Objectives of this Module",
+"text": "Objectives of this Module •Understand the basic building blocks of life. •Explore the fundamental elements and atoms. •Recognize the importance of essential elements for living organisms.",
+"not_required": false
+},
+{
+"page": 10,
+"title": "What is matter?",
+"text": "What is matter? Matter is anything that has mass and volume (occupies space). -In a chemical point of view matter is made up of atoms. -Atoms are formed from a nucleus (having protons and neutrons) and circulating negatively charged electrons. -Atoms having specific numbers of protons form elements -There are 118 elements on the periodic table 92 of them are natural. -All living and non-living matter is made of elements. -Group of elements can form molecules of compounds. In biochemistry, we are interested in the chemical structure and reactions in living cells. So, the introduction for biochemistry is the study of the living cell.",
+"not_required": false
+},
+{
+"page": 11,
+"title": "Elements and Atoms",
+"text": "Elements and Atoms Elements Substances that cannot be broken down into simpler substances by chemical means. Examples: Carbon (C), Oxygen (O), Hydrogen (H), etc. Importance: Form the basis of all matter, including living organisms. Atoms The smallest units of an element. Structure: Nucleus (protons and neutrons) surrounded by electrons. Significance: Atoms combine to form molecules, the building blocks of life.",
+"not_required": false
+},
+{
+"page": 12,
+"title": "The origin of Life",
+"text": "The origin of Life Living matter consists of some chemical elements. Those elements bind together to form molecules. Most of compounds in Biological systems are organic compounds (have Carbon) Chemical compounds have reactive functional groups that participate in biological structure and biochemical reactions. Polymerization of organic molecules form a more complex structure by the mean of condensation reaction with the removal of water. The key to the origin of living matter is the formation of membranes that separate the critical molecules required for replication and energy capture. Larger polymers of molecules form macromolecules that all together provide biological specificity of the living matter. E.g. carbohydrates, proteins, lipids, genetic material (DNA and RNA) etc.",
+"not_required": false
+},
+{
+"page": 13,
+"title": "Biological Hierarchies",
+"text": "Biological Hierarchies • Biological Hierarchy: Simple Molecules are used to Build Complex Structures Elements Molecule Cell Tissue Organ Organism Population Species Biosphere Relative sizes (or ranges) for some biological things, and the resolving power of available tools! •Note that the scale is logarithmic. •Remember: 1 m = 10 dm = 100 cm = 1000mm = 106 m =109 nm = 1010 A°",
+"not_required": false
+},
+{
+"page": 14,
+"title": "Matter Vs. Elements and molecules",
+"text": "Matter Vs. Elements and molecules Matter is anything that has mass and volume (occupies space). There are 118 elements on the periodic table 92 of them are natural. An element consists of atoms of the same kind. Any element consists of atoms. The atom is formed from a nucleus (having protons and neutrons) and circulating negatively charged electrons. The atomic number of each element represents the number of protons in its nucleus.",
+"not_required": false
+},
+{
+"page": 15,
+"title": "Periodic table of elements",
+"text": "Periodic table of elements",
+"not_required": false
+},
+{
+"page": 16,
+"title": "Chemical elements of a living cell are the same as in the Earth’s crust, but in different",
+"text": "Chemical elements of a living cell are the same as in the Earth’s crust, but in different proportions. Chemical elements of cell",
+"not_required": false
+},
+{
+"page": 17,
+"title": "Elements in living cells",
+"text": "Elements in living cells Living organisms require only 27 of the 90 common chemical elements found in the crust of the earth, to be as its essential components. There are many classifications of elements regarding its distribution in living cells. The most used one is as follow: • Macronutrients are elements that are most abundant in the cell, (C, H, N, O, P, S) • Essential elements are found in small amounts, but essential (Na, Mg, K, Ca, Mn, Fe, Co, Ni, Zn, Cu, Cl, I). • Trace Possibly Essential elements: some are common, others are less common EsI Cr, Mo, B, Al, Si, As, Se, Br).",
+"not_required": false
+},
+{
+"page": 18,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 19,
+"title": "Chemical Elements of Life",
+"text": "Chemical Elements of Life • C H N O P S: are the most abundant elements in cell. • They account for more than 99% of atoms in the human body, among them Hydrogen is of the highest. • H, O, N and C have common properties that are important to the chemistry of life. • Living organisms, are made only a small selection of these elements, four of which-carbon (C), hydrogen (H), nitrogen (N), and oxygen (O)-make up 96.5% of an organism s weight. • They all: • have relatively low atomic numbers • capable of forming one, two, three and four bonds (for H, O, N and C , in order). • form the strongest covalent bonds in general.",
+"not_required": false
+},
+{
+"page": 20,
+"title": "Chemical bonds",
+"text": "Chemical bonds • The structure and physiological processes of the body are based to a large degree, on the properties and interactions of atoms, ions and molecules. • In order to understand how living organisms are built from inanimate matter, therefore, it is crucial to know how the chemical bonds that hold atoms together in molecules are formed. Atom: is the smallest unit of matter that still retains its distinctive chemical properties.",
+"not_required": false
+},
+{
+"page": 21,
+"title": "Each atom has within its center a",
+"text": "Each atom has within its center a dense, positively charged nucleus, which is surrounded at some distance by a cloud of negatively charged electrons.",
+"not_required": false
+},
+{
+"page": 22,
+"title": "The nucleus consists of two kinds of subatomic particles:",
+"text": "The nucleus consists of two kinds of subatomic particles: a) Protons (positively charged) b) Neutrons (electrically neutral) • In a neutral atom: number of electrons = number of protons",
+"not_required": false
+},
+{
+"page": 23,
+"title": "The number of protons present in the nucleus determines its atomic number.",
+"text": "The number of protons present in the nucleus determines its atomic number. Atomic number: is the number of protons (Atomic mass = number of protons + number of neutrons or atomic weight)",
+"not_required": false
+},
+{
+"page": 24,
+"title": null,
+"text": "8 16",
+"not_required": false
+},
+{
+"page": 25,
+"title": "The electrons in an atom can exist only in certain discrete regions",
+"text": "The electrons in an atom can exist only in certain discrete regions (discrete orbits). There is a strict limit to the number of electrons that can be recommended in an orbit of a given type, a so called electron shell. • The electrons closest on average to the positive nucleus are attracted most strongly to it and occupy the inner, most tightly bound shell.",
+"not_required": false
+},
+{
+"page": 26,
+"title": "• This innermost shell can hold a maximum of two electrons.",
+"text": "• This innermost shell can hold a maximum of two electrons. • The second shell is farther away from the nucleus, and its electrons are less tightly bound. This second shell can hold up to eight electrons. • The third shell contains electrons that are even less tightly bound it can hold up to eight electrons. The fourth and fifth shells can hold 18 electrons each. Atoms with more than four shells are very rare in biological molecules.",
+"not_required": false
+},
+{
+"page": 27,
+"title": "• The electrons of an atom fill the shells in order-the first before the second,",
+"text": "• The electrons of an atom fill the shells in order-the first before the second, the second before the third, and so on. • An atom whose outermost shell is entirely filled with electrons is especially stable and therefore chemically unreactive. e.g helium with 2 electrons (and atomic number of 2) • Hydrogen by contrast, has only one electron (which leaves the outermost shell half-filled), so it is highly reactive.",
+"not_required": false
+},
+{
+"page": 28,
+"title": "• The atoms found in living tissues all have incomplete outer electron shells",
+"text": "• The atoms found in living tissues all have incomplete outer electron shells and are therefore able to react with one another to form molecules. • Atoms with incomplete outer shells have a strong tendency to interact with other atoms so as to either gain or lose enough electrons (either by sharing or by transfer) to achieve a completed outermost shell. example: • H atom needs only one more electron to fill its shell (generally acquires it by sharing-forming one covalent bond with another atom.",
+"not_required": false
+},
+{
+"page": 29,
+"title": "Types of chemical bonds",
+"text": "Types of chemical bonds",
+"not_required": false
+},
+{
+"page": 30,
+"title": "Classes of chemical bonds in biological science:",
+"text": "Classes of chemical bonds in biological science: 5 major forces maintain the structure of biomolecules: 1) Covalent bonds Covalent bonds are formed when two atoms share electrons to achieve a stable electron configuration. 2) Non-covalent bonds: Non-covalent bonds are interactions between molecules that do not involve the sharing of electrons. Ionic - Hydrogen - Hydrophobic - Van der waals bonds Only one is a strong force: The covalent bond",
+"not_required": false
+},
+{
+"page": 31,
+"title": "• The covalent bond is a bond formed between two atoms by electron sharing.",
+"text": "• The covalent bond is a bond formed between two atoms by electron sharing. (usually formed between two non-metal atoms by sharing electron pairs). • Covalent Bonds are the strongest chemical bonds, formed by the sharing of a pair of electrons. • The energy of a typical single covalent bond is ~80 kilocalories per mole (kcal/mol). However, this bond energy can vary from ~50 kcal/mol to ~110 kcal/mol depending on the elements involved. • Once formed, covalent bonds rarely break spontaneously. • Does not dissociate or break in H2O 1 - The covalent bond",
+"not_required": false
+},
+{
+"page": 32,
+"title": "• In a single bond, one electron pair is shared.",
+"text": "• In a single bond, one electron pair is shared. • In double bond, two electron pairs are shared. • In triple bond, three electron pairs are shared. For example: Single bond H2 H2O",
+"not_required": false
+},
+{
+"page": 33,
+"title": "Double bond",
+"text": "Double bond CO2 Triple bond N2",
+"not_required": false
+},
+{
+"page": 34,
+"title": "Covalent bonding occurs by a sharing of valence electrons",
+"text": "Covalent bonding occurs by a sharing of valence electrons Examples of covalent bonding:",
+"not_required": false
+},
+{
+"page": 35,
+"title": "Types of covalent bonds:",
+"text": "Types of covalent bonds: 1) Non-polar covalent bond. 2) polar covalent bond. 1) Non-polar covalent bond • It is a covalent bond in which electrons are shared equally between two atoms. • Non-polar covalent bonds are formed when the sharing atoms have the same electronegativity so the electrons are shared equally.",
+"not_required": false
+},
+{
+"page": 36,
+"title": "Example",
+"text": "Example Covalent bonds that are formed between identical atoms, as in oxygen gas (O2) and hydrogen gas (H2), Cl2 Since the electrons are equally shared between the two identical atoms, these molecules are said to be nonpolar and the bonds between them are nonpolar covalent bonds.",
+"not_required": false
+},
+{
+"page": 37,
+"title": "2) Polar covalent bond",
+"text": "2) Polar covalent bond A type of covalent bond between two different atoms in which electrons are shared unequally. The shared electrons tend to be pulled more toward one atom than the other (because of electronegativity). This results in partial charges on the atom Therefore: one end of the molecule has a slightly negative charge and the other a slightly positive charge.",
+"not_required": false
+},
+{
+"page": 38,
+"title": "Example",
+"text": "Example bond between the two atoms H and Cl",
+"not_required": false
+},
+{
+"page": 39,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 40,
+"title": "Electronegativity and bond type",
+"text": "Electronegativity and bond type Electronegativity • Electronegativity is a measure of the tendency of an atom to attract a bonding pair of electrons. • The difference in electronegativity's of two elements can be used to predict the nature of the chemical bond. If the difference in electronegativity's is between: 1.7 to 4.0: Ionic 0.3 to 1.7: Polar Covalent 0.0 to 0.3: Non-Polar Covalent",
+"not_required": false
+},
+{
+"page": 41,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 42,
+"title": "Example",
+"text": "Example Na Cl Na = 0.9, Cl = 3.0 Difference in electronegativity ( EN) is 2.1 Therefore the bond is an ionic bond",
+"not_required": false
+},
+{
+"page": 43,
+"title": "Non-covalent Interactions",
+"text": "Non-covalent Interactions • Ionic interactions • electrostatic interactions between permanently charged species, or between the ion and a permanent dipole • Dipole interactions • electrostatic interactions between uncharged but polar molecules • van der Waals interactions • weak interactions between all atoms, regardless of polarity • attractive (dispersion) and repulsive (steric) component • Hydrophobic Effect • complex phenomenon associated with the ordering of water molecules around nonpolar substances Non-covalent interactions do not involve sharing a pair of electrons. Based on their physical origin, we can divide them into:",
+"not_required": false
+},
+{
+"page": 44,
+"title": "Examples of Noncovalent Interactions",
+"text": "Examples of Noncovalent Interactions There are 4 types of non-covalent (weak) interactions among Biomolecules in aqueous solvent.",
+"not_required": false
+},
+{
+"page": 45,
+"title": "Ionic bonds result when one or more valence electrons from one atom are",
+"text": "Ionic bonds result when one or more valence electrons from one atom are completely transferred to a second atom. Thus, the electrons are not shared at all. • The first atom loses electrons so that its number of electrons becomes smaller than its number of protons, it becomes a positively charged ion. • The second atom now has more electrons than it has protons and becomes a negatively charged ion. 2 - The ionic bond",
+"not_required": false
+},
+{
+"page": 46,
+"title": "Atoms that have positive or negative charges are called ions",
+"text": "Atoms that have positive or negative charges are called ions Positively charged ions are called cations. Negatively charged ions are called anions. Example NaCl",
+"not_required": false
+},
+{
+"page": 47,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 48,
+"title": "• The sodium ion and the chloride ion will be attracted to each other and",
+"text": "• The sodium ion and the chloride ion will be attracted to each other and form an ionic bond. The ionic bond is due to the attractive forces between the positively charged sodium & the negatively charged chloride. Therefore, ionic compounds are usually between metals and nonmetals (opposite ends of the periodic table).",
+"not_required": false
+},
+{
+"page": 49,
+"title": "Comparison between ionic and covalent bonds",
+"text": "Comparison between ionic and covalent bonds",
+"not_required": false
+},
+{
+"page": 50,
+"title": "• This bond always involves a hydrogen atom.",
+"text": "• This bond always involves a hydrogen atom. • Hydrogen bonds can occur between molecules or within parts of a single molecule. When a hydrogen atom forms a polar covalent bond with an atom of oxygen or nitrogen, the hydrogen gains a slight positive charge as the electron is pulled towards the other atom. This other atom is thus described as being electronegative. Since the hydrogen has a slight positive charge, it will have a weak attraction for a second electronegative atom (oxygen or nitrogen) that may be located near it. This weak interaction is called a hydrogen bond.",
+"not_required": false
+},
+{
+"page": 51,
+"title": "In a water molecule (H O), oxygen is more electronegative than hydrogen, creating",
+"text": "In a water molecule (H O), oxygen is more electronegative than hydrogen, creating a polar covalent bond and resulting in a molecular dipole. Hydrogen bonding is a special type of dipole-dipole interaction.",
+"not_required": false
+},
+{
+"page": 52,
+"title": "Importance of Hydrogen Bonds",
+"text": "Importance of Hydrogen Bonds • Source of unique properties of water • Structure and function of proteins • Structure and function of DNA • Structure and function of polysaccharides • Binding of substrates to enzymes • Binding of hormones to receptors • Matching of mRNA and tRNA",
+"not_required": false
+},
+{
+"page": 53,
+"title": "Biological Relevance of Hydrogen Bonds",
+"text": "Biological Relevance of Hydrogen Bonds",
+"not_required": false
+},
+{
+"page": 54,
+"title": "(hydro= water; phobic= hating)",
+"text": "(hydro= water; phobic= hating) • The attraction of hydrophobic (non-polar) molecules (or non-polar parts of molecules) to each other in the presence of water (or another polar fluid). • Hydrophobic (non-polar) molecules do not interact with polar water and cannot form H-bonds. • The most important parameter for determining the stability of proteins, membranes, nucleic acids • It is one of the main factors behind: • protein folding • protein-protein association • formation of lipid micelles • binding of steroid hormones to their receptors 4 - The Hydrophobic interactions",
+"not_required": false
+},
+{
+"page": 55,
+"title": "• Nonpolar molecules (or parts of molecules) will aggregate to avoid water.",
+"text": "• Nonpolar molecules (or parts of molecules) will aggregate to avoid water. A similar situation occurs in parts of many proteins. Example In proteins, the side chains (R groups) of hydrophobic amino acids, such as phenylalanine and leucine are nonpolar",
+"not_required": false
+},
+{
+"page": 56,
+"title": "Hydrophobic bonds are very important in the formation of membranes and",
+"text": "Hydrophobic bonds are very important in the formation of membranes and in enzyme-substrate binding.",
+"not_required": false
+},
+{
+"page": 57,
+"title": "Hydrophobic Effect Favors Ligand Binding",
+"text": "Hydrophobic Effect Favors Ligand Binding • Binding sites in enzymes and receptors are often hydrophobic. • Such sites can bind hydrophobic substrates and ligands, such as steroid hormones, which displace water and increase entropy of the system. • Many drugs are designed to take advantage of the hydrophobic effect.",
+"not_required": false
+},
+{
+"page": 58,
+"title": "• Attractive force due to fluctuating electrical charges that come into play",
+"text": "• Attractive force due to fluctuating electrical charges that come into play between two atoms that are 0.3 – 0.4 nm apart. At a shorter distance, repulsive forces begin to separate. • Van der Waals bonds are the weakest of the bonds. • They are caused by small irregularities in the electron clouds around molecules, creating small forces of attraction. 5- Van der waals forces",
+"not_required": false
+},
+{
+"page": 59,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 60,
+"title": "Biochemical Significance of",
+"text": "Biochemical Significance of van der Waals Interactions • Weak individually – easily broken, reversible • Universal – occur between any two atoms that are near each other • Importance – determines steric complementarity – stabilizes biological macromolecules – facilitates binding of polarizable ligands",
+"not_required": false
+},
+{
+"page": 61,
+"title": "Inter and Intramolecular bonds",
+"text": "Inter and Intramolecular bonds Intermolecular bonds: bonds between molecules Van der Waals Forces Hydrogen Bonding Intramolecular bonds: bonds within the same molecule. Covalent Bonding - Water (H O) Ionic Bonding - Sodium Chloride (NaCl)",
+"not_required": false
+},
+{
+"page": 62,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 63,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 64,
+"title": "Biomolecules are Compounds of Carbon with a",
+"text": "Biomolecules are Compounds of Carbon with a Variety of Functional Groups • Carbon accounts for more than half the dry weight of cells. • It can form single bonds with hydrogen atoms, and both single and double bonds with oxygen and nitrogen atoms. • Of greatest significance in biology is the ability of carbon atoms to form very stable carbon–carbon single bonds. Each carbon atom can form single bonds with up to four other carbon atoms. • Two carbon atoms also can share two (or three) electron pairs, thus forming double (or triple) bonds.",
+"not_required": false
+},
+{
+"page": 65,
+"title": "The unique characteristics of Carbon",
+"text": "The unique characteristics of Carbon • Covalently linked carbon atoms in biomolecules can form linear chains, branched chains, and cyclic structures. • To these carbon skeletons functional groups are added, which confer specific chemical properties on the molecule. • The bonding versatility of carbon is a major factor that give carbon these unique characteristics in the biological system. • No other chemical element can form molecules of such widely different sizes and shapes or with such a variety of functional groups.",
+"not_required": false
+},
+{
+"page": 66,
+"title": "Most biomolecules can be regarded as derivatives of hydrocarbons, with hydrogen",
+"text": "Most biomolecules can be regarded as derivatives of hydrocarbons, with hydrogen atoms replaced by a variety of functional groups to yield different families of organic compounds. Examples • alcohols, which have one or more hydroxyl groups; • amines, with amino groups; • aldehydes and ketones, with carbonyl groups; • carboxylic acids, with carboxyl groups",
+"not_required": false
+},
+{
+"page": 67,
+"title": "The chemical “personality” of a compound is determined by the",
+"text": "The chemical “personality” of a compound is determined by the chemistry of its functional groups and their disposition in three- dimensional space. From functional groups present in organic biomolecules it is possible to analyze and predict their chemical behavior and reactions. Most of biomolecules are polyfunctional, containing two or more different kinds of functional groups. Example: Amino acids, Glucose",
+"not_required": false
+},
+{
+"page": 68,
+"title": "Common Functional Groups of Biomolecules",
+"text": "Common Functional Groups of Biomolecules",
+"not_required": false
+},
+{
+"page": 69,
+"title": "Functional Groups in Biochemistry",
+"text": "Functional Groups in Biochemistry OH R Alcohol Carboxylic acid Thiol SH R R C OH O R C O - O OH Hydroxyl Carboxylate Sulfahydryl SH C OH O Example: amino acid (cysteine) Example: amino acid (cysteine) CH3(CH2)16COOH Example: amino acid (serine) Example: amino acid (serine) Example: fatty acid (Palmitic acid) Example: fatty acid (Palmitic acid)",
+"not_required": false
+},
+{
+"page": 70,
+"title": "Ketone",
+"text": "Ketone Aldehyde R C H O R C R O R C NH2 O Amide Acyl Carbonyl C R O C O P O O O - OH Phosphate Phosphoryl P O O - O - Example: acetone Example: acetone Example: Phosphatetic acid Example: Phosphatetic acid Example: acetamide",
+"not_required": false
+},
+{
+"page": 71,
+"title": "Many biomolecules are polyfunctional, containing two or more different kinds of",
+"text": "Many biomolecules are polyfunctional, containing two or more different kinds of functional groups, each with its own chemical characteristics and reactions. Biological Molecules Typically Have Several Functional Groups",
+"not_required": false
+},
+{
+"page": 72,
+"title": "The 4 Major macromolecules",
+"text": "The 4 Major macromolecules There are 4 major macromolecules (polymers) in the cell formed by condensation of smaller building blocks (monomers) by the removal of H2O (dehydration): Macromolecule (polymers) Building blocks (monomers) Name of bond Carbohydrate Monosaccharides Glycosidic bond Proteins Amino acids Peptide bond Nucleic acids Nucleotides Phospho diester bond Lipids Fatty acids + alcohol Ester bond",
+"not_required": false
+},
+{
+"page": 73,
+"title": "Example of a macromolecule having different",
+"text": "Example of a macromolecule having different types of bonds (Protein structure)",
+"not_required": false
+},
+{
+"page": 74,
+"title": "Example of a macromolecule having different",
+"text": "Example of a macromolecule having different types of bonds (Protein structure)",
+"not_required": false
+},
+{
+"page": 75,
+"title": "Example of a macromolecule having different",
+"text": "Example of a macromolecule having different types of bonds (Protein structure)",
+"not_required": false
+},
+{
+"page": 76,
+"title": "Example of a macromolecule having different",
+"text": "Example of a macromolecule having different types of bonds (DNA structure)",
+"not_required": false
+},
+{
+"page": 77,
+"title": "Chemistry and Life",
+"text": "Chemistry and Life Living organisms operate within the same laws that apply to physics and chemistry: Conservation of mass, energy Laws of thermodynamics Laws of chemical kinetics Principles of chemical reactions",
+"not_required": false
+},
+{
+"page": 78,
+"title": "Summary of the Chemical Foundations of",
+"text": "Summary of the Chemical Foundations of Biochemistry • Because of its bonding versatility, carbon can produce a broad array of carbon– carbon skeletons with a variety of functional groups; these groups give biomolecules their biological and chemical personalities. • A nearly universal set of several hundred small molecules is found in living cells; the interconversions of these molecules in the central metabolic pathways have been conserved in evolution. • Proteins and nucleic acids are linear polymers of simple monomeric subunits; their sequences contain the information that gives each molecule its three-dimensional structure and its biological functions. • Interactions between biological molecules are almost invariably stereospecific: they require a complementary match between the interacting molecules.",
+"not_required": false
+},
+{
+"page": 79,
+"title": "Chapter 2: Water &",
+"text": "Chapter 2: Water & buffers BCH 103 Biochemical Fundamentals of Life OMOQJOMOR",
+"not_required": false
+},
+{
+"page": 80,
+"title": "Water",
+"text": "Water Learning goals: To answer the following questions? • What kind of interactions occur between molecules? • Why water is a good medium for life? • Why nonpolar moieties aggregate in water? • How dissolved molecules alter properties of water? • How weak acids and bases behave in water? • How buffers work and why we need them? • How water participates in biochemical reactions?",
+"not_required": false
+},
+{
+"page": 81,
+"title": "The Solvent of Life",
+"text": "The Solvent of Life • We are ~ 70% Water • H2O is key to the behavior of macromolecules. • All life transformations occur in aqueous media • Most biochemical reactions take place in water • Water is a reactant in a number of reactions, usually in the form of H+ and OH-. • Even water insoluble compounds such as lipid membranes derive their structure and function by interaction with H2O • Biomolecules assume their shapes in response to the aqueous medium.",
+"not_required": false
+},
+{
+"page": 82,
+"title": "Structure of Water",
+"text": "Structure of Water The difference between O and H in electronegativity creates polar bonds -OH is a very polar bond H2O can donate and accept hydrogen bonds H2O can function as an acid or a base Structure: water is a bent molecule (geometry & polarity)",
+"not_required": false
+},
+{
+"page": 83,
+"title": "Geometry Determines Polarity",
+"text": "Geometry Determines Polarity While both bonds O-H and C-O are polar the sum of vectors in CO2 is zero, and therefore, CO2 is nonpolar molecule while H2O is polar molecule",
+"not_required": false
+},
+{
+"page": 84,
+"title": "Hydrogen Bonding in Water",
+"text": "Hydrogen Bonding in Water Partial charges cause electrostatic attractions between O and H Each H2O can bind 4 other H2O s. H-bonding among its molecules gives water unusual properties • Polar molecule • Cohesion • Adhesion • Density – greatest at 4oC (Expand when freeze) • Universal solvent of life",
+"not_required": false
+},
+{
+"page": 85,
+"title": "Hydrogen Bonding in Water (ii)",
+"text": "Hydrogen Bonding in Water (ii) Two H2O molecules joined by a hydrogen bond (designated by three blue lines) between the oxygen atom of the upper molecule and a hydrogen atom of the lower one. Hydrogen bonds are longer and weaker than covalent O—H bonds",
+"not_required": false
+},
+{
+"page": 86,
+"title": "Ice: Water in a Solid State",
+"text": "Ice: Water in a Solid State • Water has many different crystal forms; the hexagonal ice is the most common. • Hexagonal ice forms an organized lattice and thus has a low entropy. • Hexagonal ice contains maximal hydrogen bonds/ water molecules, forcing the water molecules into equidistant arrangement. • Thus: • ice has lower density than liquid water • ice floats",
+"not_required": false
+},
+{
+"page": 87,
+"title": "Water: Ice, Liquid, and Vapor",
+"text": "Water: Ice, Liquid, and Vapor H20 NH3 CH4 H2S Molecular weight 18 17 16 32 Boiling point (°C) 100 -33 -161 -60.7 Melting point(°C) 0 -78 -163 -65.5 Viscosity (centipoises) 1.01 0.35 0.10 0.15",
+"not_required": false
+},
+{
+"page": 88,
+"title": "•In ice, each water molecule",
+"text": "•In ice, each water molecule forms four hydrogen bonds, the maximum possible for a water molecule, creating a regular crystal lattice. •By contrast, in liquid water at room temperature and atmospheric pressure, each water molecule hydrogen- bonds with an average of 3.4 other water molecules. •This crystal lattice structure makes ice less dense than liquid water, and thus ice floats on liquid water.",
+"not_required": false
+},
+{
+"page": 89,
+"title": "Water as a Solvent",
+"text": "Water as a Solvent •Water is a good solvent for charged and polar substances: –amino acids and peptides –small alcohols –monosaccharides (carbohydrates) •Water is a poor solvent for nonpolar substances: –nonpolar gases –aromatic moieties –aliphatic chains",
+"not_required": false
+},
+{
+"page": 90,
+"title": "Water as a solvent: H-bonding",
+"text": "Water as a solvent: H-bonding Based on their interaction with H2O, Molecules are divided into two types: Hydrophobic molecules: do not interact with H2O Hydrophilic molecules: able to interact with H2O via polar functional groups or charged groups",
+"not_required": false
+},
+{
+"page": 91,
+"title": "Water As a Solvent: Ionic Interactions",
+"text": "Water As a Solvent: Ionic Interactions Water can solvate charged molecules (both cations & anions) Water projects its partially positive hydrogens towards negatively charged ions. Water projects its partially negative oxygen towards positively charged ions Notice the opposite orientation of water molecules around a cation versus anion. This type of interaction is called ion–dipole interactions.",
+"not_required": false
+},
+{
+"page": 92,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 93,
+"title": "It is attraction between molecules of the same substance.",
+"text": "It is attraction between molecules of the same substance. Water has a high Cohesion because of Hydrogen bonding. Attraction between particles of the same substance results in Surface tension (a measure of the strength of water’s surface) Surface tension, a measure of the force necessary to stretch or break the surface of a liquid, is related to cohesion. Strong intermolecular forces = High surface tension Cohesion",
+"not_required": false
+},
+{
+"page": 94,
+"title": "Water has a greater surface tension than most other liquids because hydrogen",
+"text": "Water has a greater surface tension than most other liquids because hydrogen bonds among surface water molecules resist stretching or breaking the surface. Water behaves as if covered by an invisible film. This surface film on the water allows them to form water droplets Surface Tension Experiment: Water Drop Races",
+"not_required": false
+},
+{
+"page": 95,
+"title": "Adhesion",
+"text": "Adhesion It is an attraction between molecules of different substances. The meniscus shown below forms when water adheres to the sides of the glass container. Adhesion causes capillary Action, which gives water the ability to “climb” structures.",
+"not_required": false
+},
+{
+"page": 96,
+"title": "Mercury",
+"text": "Mercury Water Cohesion vs Adhesion A convex meniscus occurs when the molecules have a stronger attraction to each other than to the container, as with mercury and glass.",
+"not_required": false
+},
+{
+"page": 97,
+"title": "Cohesion vs Adhesion",
+"text": "Cohesion vs Adhesion",
+"not_required": false
+},
+{
+"page": 98,
+"title": "Osmotic Pressure",
+"text": "Osmotic Pressure Water moves from areas of high water concentration (low solute concentration) to areas of low water concentration (high solute concentration). Osmotic pressure ( ) is the force necessary to resist the movement. Osmotic pressure is influenced by the concentration of each solute in the solution. Dissociated components of a solute individually influence the osmotic pressure.",
+"not_required": false
+},
+{
+"page": 99,
+"title": "Osmotic Pressure",
+"text": "Osmotic Pressure",
+"not_required": false
+},
+{
+"page": 100,
+"title": "Effect of Osmotic Pressure on Cells",
+"text": "Effect of Osmotic Pressure on Cells",
+"not_required": false
+},
+{
+"page": 101,
+"title": "Ionization of Water",
+"text": "Ionization of Water • O-H bonds are polar and can dissociate heterolytically. • Products are a proton (H+) and a hydroxide ion (OH–). • Dissociation of water is a rapid reversible process. • Most water molecules remain un-ionized, thus pure water has very low electrical conductivity (resistance: 18 M •cm). • The equilibrium is strongly to the left (low Keq). • The extent of dissociation depends on the temperature. • Pure water has very low electrical conductivity",
+"not_required": false
+},
+{
+"page": 102,
+"title": "Ionization of Water",
+"text": "Ionization of Water Concentrations of participating species in an equilibrium process are not independent but are related via the equilibrium constant: Keq can be determined experimentally, it is 1.8 • 10–16 M at OR C. [H2O] can be determined from water density, it is 55.5 M. 2 14 - 2 M 10 1 ] OH ][ H [ ] O H [ + = = = eq w K K Ionic product of water: In pure water, [H+] = [OH–] = 10–7 M.",
+"not_required": false
+},
+{
+"page": 103,
+"title": "Proton Hydration",
+"text": "Proton Hydration • Protons do not exist free in solution. • They are immediately hydrated to form hydronium ions (H3O+). • A hydronium ion is a water molecule with a proton associated with one of the nonbonding electron pairs. • Hydronium ions are solvated by nearby water molecules. • The covalent and hydrogen bonds are interchangeable. This allows for an extremely fast mobility of protons in water via “proton hopping.”",
+"not_required": false
+},
+{
+"page": 104,
+"title": "Proton Hopping",
+"text": "Proton Hopping",
+"not_required": false
+},
+{
+"page": 105,
+"title": "What Is pH?",
+"text": "What Is pH? • pH is defined as the negative logarithm of the hydrogen ion concentration. The pH and pOH must always add up to 14. • In neutral solution, [H+] = [OH–] and the pH is 7. • pH can be negative ([H+] = 6 M). pH = log[H+] 2 14 - M 10 1 ] OH ][ H [ + = = w K 14 ] OH log[ ] H log[ - + = + 14 pOH pH = +",
+"not_required": false
+},
+{
+"page": 106,
+"title": "[H+] (M)",
+"text": "[H+] (M) pH [OH–] (M) pOHa 100 (1) 0 10–14 14 10–1 1 10–13 13 10–2 2 10–12 12 10–3 3 10–11 11 10–4 4 10–10 10 10–5 5 10–9 9 10–6 6 10–8 8 10–7 7 10–7 7 10–8 8 10–6 6 10–9 9 10–5 5 10–10 10 10–4 4 10–11 11 10–3 3 10–12 12 10–2 2 10–13 13 10–1 1 10–14 14 100 (1) 0",
+"not_required": false
+},
+{
+"page": 107,
+"title": "The pH of a solution of 1 M HCl is:",
+"text": "The pH of a solution of 1 M HCl is: A) 0 B) 0.1 C) 1 D) 10 E) -1 The pH of a solution of 0.1 M HCl is: A) 0 B) 0.1 C) 1 D) 10 E) -1 The pH of a solution of 0.1 M NaOH is: A) 0.1 B) 1.0 C) 12.8 D) 13 E) 14",
+"not_required": false
+},
+{
+"page": 108,
+"title": "Dissociation of Weak Electrolytes:",
+"text": "Dissociation of Weak Electrolytes: Principle • Weak electrolytes dissociate only partially in water. • The extent of dissociation is determined by the acid dissociation constant Ka. • We can calculate the pH if the Ka is known. But some algebra is needed! C H 3 O O H C H 3 O O + H 2 O - + H 3 O + K e q M 10 74 .1 COOH] CH [ ] COO CH ][ H [ 5 3 - 3 + = = a K",
+"not_required": false
+},
+{
+"page": 109,
+"title": "It is a chemical system that tends to resist large changes in pH upon the addition",
+"text": "It is a chemical system that tends to resist large changes in pH upon the addition of small amounts of H+ or OH- ions. • Common buffer mixtures contain two substances: a conjugate acid and a conjugate base. Buffers",
+"not_required": false
+},
+{
+"page": 110,
+"title": "H2O",
+"text": "H2O + H2O H3O + + OH- Weak acids dissociate weakly because they have strong conjugate base that bind hydrogen. Strong acids ionize easily to give H- because they have weak conjugate base Acids are proton donors Bases are proton acceptors Buffering capacity of acid/anion system is greatest at pH = pKa. Buffering capacity is lost when the pH differs from pKa by more than 1 pH unit. At pH = pKa, there is a 50:50 mixture of acid and anion forms of the compound.",
+"not_required": false
+},
+{
+"page": 111,
+"title": "Buffers",
+"text": "Buffers NH4+ + H2O H3O+ + NH3 HCl + H2O H3O + + Cl- HSO4 + H2O H3O + + SO4- HBr + H2O H3O + + Br-",
+"not_required": false
+},
+{
+"page": 112,
+"title": "• Together the two species (conjugate acid plus conjugate base)",
+"text": "• Together the two species (conjugate acid plus conjugate base) • Resist large changes in pH by partially absorbing additions of [H+] or [OH-] ions to the system. contains a weak acid and a salt of the weak acid (conjugate base). contains a weak base and a salt of the weak base (conjugate acid).",
+"not_required": false
+},
+{
+"page": 113,
+"title": "• If H+ ions are added to the buffered solution, they react partially with the",
+"text": "• If H+ ions are added to the buffered solution, they react partially with the conjugate base present to form the conjugate acid. Thus some H+ ions are taken out of circulation. • If OH- ions are added to the buffered solution, they react partially with the conjugate acid present to form water and the conjugate base. Thus, some OH- are taken out of circulation. Example of acidic buffer (CH3COOH/CH3COO-) (H2CO3/ HCO3 -)",
+"not_required": false
+},
+{
+"page": 114,
+"title": "Example",
+"text": "Example How can this acidic buffer (H2CO3/ HCO3-) resist change in pH?",
+"not_required": false
+},
+{
+"page": 115,
+"title": "Example",
+"text": "Example How can this acidic buffer (CH3COOH/ CH3COONa) resist change in pH?",
+"not_required": false
+},
+{
+"page": 116,
+"title": "Example",
+"text": "Example How can this acidic buffer (NH4OH/ NH4Cl) resist change in pH?",
+"not_required": false
+},
+{
+"page": 117,
+"title": "• The buffer working range is determined by the pKa of the",
+"text": "• The buffer working range is determined by the pKa of the conjugate acid. • The best buffering region is one pH unit on either side of the pKa value pH = pKa 1",
+"not_required": false
+},
+{
+"page": 118,
+"title": "• A titration curve is the plot of the pH of the analyte solution versus the volume",
+"text": "• A titration curve is the plot of the pH of the analyte solution versus the volume of the titrant added as the titration progresses. • A measured volume of the acid is titrated with a base solution, usually sodium hydroxide (NaOH) of known concentration. • The NaOH is added in small increments until the acid is consumed (neutralized). Titration curves",
+"not_required": false
+},
+{
+"page": 119,
+"title": "Titration curve of acetic acid",
+"text": "Titration curve of acetic acid",
+"not_required": false
+},
+{
+"page": 120,
+"title": "Henderson–Hasselbalch Equation",
+"text": "Henderson–Hasselbalch Equation HA H+ + A- HA] [ ] A [ log p pH - + = a K HA] [ ] A ][ H [ - + = a K ] A [ HA] [ ] [H - a + K = A-] [ HA] [ log -log ] log[H - = + a K",
+"not_required": false
+},
+{
+"page": 121,
+"title": "Biological Buffer Systems",
+"text": "Biological Buffer Systems • Maintenance of intracellular pH is vital to all cells. • Enzyme-catalyzed reactions have optimal pH. • Solubility of polar molecules depends on H-bond donors and acceptors. • Equilibrium between CO2 gas and dissolved HCO3 – depends on pH. • Buffer systems in vivo are mainly based on: • phosphate, concentration in millimolar range • bicarbonate, important for blood plasma • histidine, efficient buffer at neutral pH",
+"not_required": false
+},
+{
+"page": 122,
+"title": "Henderson–Hasselbalch Equation:",
+"text": "Henderson–Hasselbalch Equation: Example",
+"not_required": false
+},
+{
+"page": 123,
+"title": "Chapter 3",
+"text": "BCH 103 Chapter 3 Functional groups",
+"not_required": false
+},
+{
+"page": 124,
+"title": "Functional Groups",
+"text": "Functional Groups Functional groups are attached to carbon skeletons in organic molecules (including biological molecules) and give compounds their functionality. The basic backbone of organic molecules is the hydrocarbon chain, upon which functional groups are found. The functional groups, together with their hydrocarbon backbone, provide the physical characteristics, structure, and function of biological molecules.",
+"not_required": false
+},
+{
+"page": 125,
+"title": "Functional Groups Hydroxyl (OH)",
+"text": "Functional Groups Hydroxyl (OH) Hydroxyl (OH). Hydroxyl groups are contained in polar compounds such as alcohols and carbohydrates. The hydroxyl group is polar, increases water solubility, and is involved in hydrogen bonds. Hydroxyl Structure and Formula In a hydroxyl group, the oxygen atom and hydrogen atom are bonded by a covalent bond. In a covalent bond, electrons are shared between atoms. Alcohols are generally represented by the formula R-OH. The R represents an alkyl group with whom -OH is covalently bonded to.",
+"not_required": false
+},
+{
+"page": 126,
+"title": "Examples of molecules containing one or more hydroxyl",
+"text": "Examples of molecules containing one or more hydroxyl functional groups. Functional Groups Hydroxyl (OH)",
+"not_required": false
+},
+{
+"page": 127,
+"title": "Hydroxyl Group Properties",
+"text": "Hydroxyl Group Properties Polarity : The hydroxyl group is polar Hydrogen Bonding : The polarity of the hydroxyl group enables it to undergo hydrogen bonding. During hydrogen bonding, hydrogen from one molecule will form a hydrogen bond with a very electronegative element such as nitrogen, oxygen, or fluorine. Hydrophilic: The hydroxyl group is hydrophilic. A hydrophilic molecule is attracted to water. Functional Groups Hydroxyl (OH) -O-H A- +",
+"not_required": false
+},
+{
+"page": 128,
+"title": "Alcohols & Phenols",
+"text": "Alcohols & Phenols Alcohols and phenols are organic compounds with at least one hydroxyl group attached to a saturated or an aryl carbon, respectively Alcohols: Any molecule having –OH group (Hydroxyl) bound to an alkyl chain. Primary, secondary, and tertiary alcohols based on what's bound to the C-OH group. Important in many biological molecules Some Amino acids, carbohydrates, and certain lipids alkanes are a homologous series of hydrocarbons . ,alkyle missing H aryl is any functional group or substituent derived from an aromatic ring, usually an aromatic hydrocarbon, such as phenyl",
+"not_required": false
+},
+{
+"page": 129,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 130,
+"title": "Properties of Alcohols",
+"text": "Properties of Alcohols The -OH in alcohols has properties like H2O Can participate in H-bonding Polar group Water soluble but long carbon chain reduces solubility: R-OH C1 - C5 Highly soluble C5 - C7 Moderately soluble C8 and above Slightly soluble/insoluble -O-H A- +",
+"not_required": false
+},
+{
+"page": 131,
+"title": "Reactions of alcohols",
+"text": "Reactions of alcohols Dehydration: removal of a water Oxidation: conversion of OH to =O. Remember OIL RIG Oxidation is the loss of electrons, gain of oxygen or loss of hydrogen Reduction Is is the gain of electrons, loss of oxygen or gain of hydrogen R CH2 CH R OH R CH CH R H+ Heat + H2O R CH2 OH R C O H Aldehyde R CH R OH R C R O Ketone",
+"not_required": false
+},
+{
+"page": 132,
+"title": "Alcohols & Phenols",
+"text": "Alcohols & Phenols Phenols A hydroxyl group bound to an aryl or aromatic group (e.g., phenyl)",
+"not_required": false
+},
+{
+"page": 133,
+"title": "Phenols",
+"text": "Phenols Compounds with hydroxyl group bound to a benzene ring They are weak acids Can lose a proton to strong bases. (Notice) Aliphatic alcohols do not act as acids. The anion formed is not stable. The ring of phenol is easily oxidized. In vivo, special enzymes can accomplish this. In vivo means “in life” or “in a living cell” In vitro means “in glass” OH OH O - Strong Base",
+"not_required": false
+},
+{
+"page": 134,
+"title": "Functional Groups Carbonyl (C=O)",
+"text": "Functional Groups Carbonyl (C=O) Carbonyl (C=O). Carbonyl groups are polar groups with a double bond between C and O Because oxygen is more electronegative than carbon, the bond is polar. +",
+"not_required": false
+},
+{
+"page": 135,
+"title": "Compounds containing the carbonyl group",
+"text": "Compounds containing the carbonyl group Aldehydes have a H-atom or a carbon substituent (alkyl, cycloalkyl, aromatic) bound to a CHO group (carbonyl group bound to a H-atom): General formula for aldehyde: Functional Groups Carbonyl (C=O)",
+"not_required": false
+},
+{
+"page": 136,
+"title": "Compounds containing the carbonyl group",
+"text": "Compounds containing the carbonyl group Ketones have two carbon substituents (akyl, cycloalkyl, aromatic and not necessarily the same) General formula for a Ketones: Functional Groups Carbonyl (C=O)",
+"not_required": false
+},
+{
+"page": 137,
+"title": "Functional Groups Carboxyl (COOH).",
+"text": "Functional Groups Carboxyl (COOH). Carboxyl (COOH). Carboxyl groups are polar groups contained in carboxylic acids. They lose their H ions to form acids such as acetic acid (vinegar) and have a negative charge when they lose their proton. * Fatty acids and amino acids have carboxyl groups. General formula for carboxylic acids:",
+"not_required": false
+},
+{
+"page": 138,
+"title": "Carboxylic acids",
+"text": "Carboxylic acids Many biological molecules contain carboxylic group or one of its derivatives. Proteins, amino acids; , lipids, fatty acids; carbohydrates, sugar, and many others. General Formula: -COOH (carboxyl) Any R possible: H, alkyl or aromatic chain Derivatives Formula, where Z = could be: -Cl (Acid chloride) -OR, -OAr (Ester) -NH2, -NHR (Amide) R C O OH R C O Z",
+"not_required": false
+},
+{
+"page": 139,
+"title": "Properties of Carboxylic Acids",
+"text": "Properties of Carboxylic Acids The carboxylic group is one of the most polar groups in biochemistry Both parts of the group are polar -C=O -O-H –O-H is so polar, it is nearly ionic bond Presence of carboxylic group: increases the solubility in water Solubility decreases rapidly as MW increases. Adds acidic character R C O O H + - - +",
+"not_required": false
+},
+{
+"page": 140,
+"title": "Acidity of Carboxylic Acids",
+"text": "Acidity of Carboxylic Acids All carboxylic acids are weak acids. They can ionize into H+ and an anion. Addition of strong acids drive the reaction to the right Carboxylic acids occur largely as their anions in living cells and body fluids. The carboxylates are salts, example, sodium acetate . R - COOH R - COO- + H+",
+"not_required": false
+},
+{
+"page": 141,
+"title": "Functional Groups Amino (NH2).",
+"text": "Functional Groups Amino (NH2). Amino (NH). An amino group is one type of functional group and consists of one nitrogen and two hydrogens bonded together through single covalent bonds. The amino group's molecular formula is NH2. Amino groups are polar groups, because nitrogen is electronegative (like oxygen), it pulls the electrons closer to it, as a result of this, nitrogen has a partial negative charge, whereas the hydrogen end has a partial positive charge giving an amino group polar characteristics. Amino groups found in molecules such as methylamine and amino acids.",
+"not_required": false
+},
+{
+"page": 142,
+"title": "Properties of Amines",
+"text": "Properties of Amines Nitrogen is very but not quite as electronegative as oxygen. Electronegativity is a chemical property that describes the tendency of an atom or a functional group to attract electrons towards itself O > S > N Thus: Amino group are polar groups Can participate in H-bonding (acceptor & donors) Amines can also share H bonds with water, so they are more soluble in water than alkanes. H bonds are not as strong as in alcohols Weak bases (similar to ammonia, a common weak inorganic base). -N-H A- +",
+"not_required": false
+},
+{
+"page": 143,
+"title": "Amino groups are one of the main components of an amino",
+"text": "Amino groups are one of the main components of an amino acid, the monomer (building block) of a protein. In the figure below, the amino group, which is a component of an amino acid's basic structure, is highlighted in green Amines can be primary, secondary, or tertiary, depending on where they are found in the hydrocarbon backbone. Amines can act as bases, with primary amines becoming positively charged when protonated in molecules like amino acids. Functional Groups Amino (NH2).",
+"not_required": false
+},
+{
+"page": 144,
+"title": "Amines can be primary, secondary, or tertiary, depending on",
+"text": "Amines can be primary, secondary, or tertiary, depending on where they are found in the hydrocarbon backbone. Amines can act as bases, with primary amines becoming positively charged when protonated in molecules like amino acids. Functional Groups Amino (NH2).",
+"not_required": false
+},
+{
+"page": 145,
+"title": "Many biological molecules contain amino groups.",
+"text": "Many biological molecules contain amino groups. amino acids, DNA, RNA bases, alkaloids (e.g., caffeine, nicotine) General formula R’s are not necessarily identical. Can be considered as substituted ammonia molecules. Amines are basic groups and can accept protons to become acidic. Amines Primary Secondary Tertiary NH2 R N R oN H N R oN R2 NH3 + R N H + R oN H N H + R oN R2 Functional Groups Amino (NH2).",
+"not_required": false
+},
+{
+"page": 146,
+"title": "Functional Groups Sulfhydryl (SH).",
+"text": "Functional Groups Sulfhydryl (SH). The sulfhydryl group is a group with a sulfur and hydrogen atom. The -SH can be called the thiol, mercaptan, or sulfhydryl group. The sulfur in a sulfhydryl group is attached to a hydrogen and a carbon (R group). Sulfhydryl groups help stabilize proteins by reacting with each other to form cross bridges in the protein structure. They are contained in thiols, such as mercaptoethanol and the amino acid cysteine.",
+"not_required": false
+},
+{
+"page": 147,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 148,
+"title": "S is less electronegative than O",
+"text": "S is less electronegative than O Less polar than alcohols Weaker H-boding capability Less water solubility Have some of the strongest & unpleasant odors Functional Groups Sulfhydryl (SH).",
+"not_required": false
+},
+{
+"page": 149,
+"title": "Functional Groups Sulfhydryl (SH).",
+"text": "Functional Groups Sulfhydryl (SH). •Methanethiol •Ethanethiol •Coenzyme A •Glutathione •Cysteine •Thiamin (vitamin B1) Compounds containing a sulfhydryl are found in many different structures. Sulfhydryl examples include:",
+"not_required": false
+},
+{
+"page": 150,
+"title": "Functional Groups Phosphates (PO).",
+"text": "Functional Groups Phosphates (PO). Phosphates (PO). A phosphate group is a phosphorus atom bound to four oxygen atoms Found in organic phosphates such as glycerol phosphate, these groups store energy that can be passed from one molecule to another by the transfer of a phosphate group. * DNA and ATP are important biological molecules that contain phosphate.",
+"not_required": false
+},
+{
+"page": 151,
+"title": "Functional Groups Phosphates (PO).",
+"text": "Functional Groups Phosphates (PO). When a phosphate ion is attached to a carbon atom on an organic molecule, the chemical linkage is referred to as a phosphate ester, and the whole species is called an organic monophosphate. Glucose-6-phosphate is an example.",
+"not_required": false
+},
+{
+"page": 152,
+"title": "Functional Groups Phosphates (PO).",
+"text": "Functional Groups Phosphates (PO). If an organic molecule is linked to two or three phosphate groups, the resulting species are called organic diphosphates and organic triphosphates, adenosine triphosphate (ATP) are good examples",
+"not_required": false
+},
+{
+"page": 153,
+"title": "Amides",
+"text": "Amides One of the important bonds in Biochemistry Amides are derivatives of carboxylic acids. General formula: Can be prepared from acids + ammonia simple amides + amine Substituted amides Peptide bond is an amide bond between amino acids The C-N bond is the amide bond. One of the strongest bonds in biochemistry . It can be broken but require strong acid or base + high temperatures. R C O NH2 R C O NH",
+"not_required": false
+},
+{
+"page": 154,
+"title": "Amide Properties",
+"text": "Amide Properties Amide molecules are polar. They can participate in H-bonding as donor or acceptor The forces among simple amides are so great that all are solids at room temperature, except methanamide (formamide). Amides are NOT basic molecules. The amine group of amide can not accept protons or get ionized They are neutral in an acid-base sense. Remember; Amines are basic groups. But Amides aren’t",
+"not_required": false
+},
+{
+"page": 155,
+"title": "Comparing the basicity of alkylamines to amides",
+"text": "Comparing the basicity of alkylamines to amides With an alkyl amine the lone pair electron is localized on the nitrogen. But the lone pair electron on an amide are delocalized between the nitrogen and the oxygen through resonance. This makes amides much less basic compared to alkylamines.",
+"not_required": false
+},
+{
+"page": 156,
+"title": "Common Linkages in biochemistry",
+"text": "Common Linkages in biochemistry Formation of ester (alcohol and acid) Formation of ether (2 alcohols dehydration)",
+"not_required": false
+},
+{
+"page": 157,
+"title": "Common Linkages in biochemistry",
+"text": "Common Linkages in biochemistry Formation of phosphate esters (Reaction of orthophosphoric acid with alcohol for synthesis of phosphate esters) Formation of Amide’ (by replacement of the hydroxyl group (OH) of an acid by an amino group (NR2, in which R may represent a hydrogen atom or an organic combining group such as methyl, CH3",
+"not_required": false
+},
+{
+"page": 158,
+"title": "Common Linkages in biochemistry",
+"text": "Common Linkages in biochemistry Formation of phosphodiester (forms when exactly two hydroxyl groups in phosphoric acid react with a hydroxyl group on other molecules forming ester bonds)",
+"not_required": false
+},
+{
+"page": 159,
+"title": "Common Linkages in biochemistry",
+"text": "Common Linkages in biochemistry Formation of 'phosphate anhydride' (When two phosphate groups are linked to each other, the linkage is referred to as a 'phosphate anhydride', and the ion is called 'inorganic pyrophosphate' (abbreviation PPi).",
+"not_required": false
+},
+{
+"page": 160,
+"title": "The ABCs of Life",
+"text": "The ABCs of Life The organic compounds from which most cellular materials are constructed: the ABCs of biochemistry. Shown here are (a) six of the 20 amino acids from which all proteins are built (the side chains are shaded pink); (b) the five nitrogenous bases, two five-carbon sugars, and phosphate ion from which all nucleic acids are built; (c) five components of membrane lipids; and (d) D-glucose, the simple sugar from which most carbohydrates are derived.",
+"not_required": false
+},
+{
+"page": 161,
+"title": "Chapter 4: The Cell",
+"text": "Chapter 4: The Cell",
+"not_required": false
+},
+{
+"page": 162,
+"title": "Cell Theory",
+"text": "Cell Theory The cell theory is proposed and developed in the 1600-1800s. The main parts of the cell theory today are: • Cell is the smallest unit of living matter. • Don’t confuse this with electrons, protons, atoms, proteins, DNA, etc. These are lifeless molecules • Cell is the structural & functional unit of all organs and/or organisms. • All organisms are composed of one or more types of cells. • All cells come from pre-existing cells by division. • Spontaneous generation does not occur. • Cell is capable of reproduction. • Cells contains hereditary information which is passed from cell to cell during cell division. • All energy flow (metabolism & biochemistry) of life occurs within cells. So, The Cell is The Universal Building Block for living organisms",
+"not_required": false
+},
+{
+"page": 163,
+"title": "Six Kingdoms of Life Defined by",
+"text": "Six Kingdoms of Life Defined by Organism, Cellular, and Molecular Differences Six kingdoms • Archaea • Bacteria • Protista • Fungi • Plantae • Animalia Cellular organization Unicellular prokaryote Unicellular prokaryote Unicellular eukaryote Uni- or Multicellular eukaryote Multicellular eukaryote Multicellular eukaryote",
+"not_required": false
+},
+{
+"page": 164,
+"title": "Typical Cells",
+"text": "Typical Cells • Cells from different organisms have different shapes, structures, and sizes but all Cells Share Some Common Features • All cells have protoplasm. • They are usually divided into two broad groups: Eukaryotes and Prokaryotes. Eukaryotic cells (Eu = true; kary = nucleus): have a membrane-bound nucleus and a variety of organelles and internal membranes. Prokaryotic cells (Pro = before) are smaller (a general rule) and lack much of the internal compartmentalization and complexity of eukaryotic cells; No membrane-bound nucleus or other organelles. Viruses do not always conform to cell theory: • one or more of the basic cell components is missing. • Inside the host cell, viruses are living matters.",
+"not_required": false
+},
+{
+"page": 165,
+"title": "All Cells Share Some Common Features",
+"text": "All Cells Share Some Common Features",
+"not_required": false
+},
+{
+"page": 166,
+"title": "Sizes and Shapes of Cells",
+"text": "Sizes and Shapes of Cells Notice: Cells in the figure is represented according to the proportion of its size using the suitable scale.",
+"not_required": false
+},
+{
+"page": 167,
+"title": "Prokaryotes",
+"text": "Prokaryotes Prokaryotes; all in one!! It shows a limited range of morphologies but very diverse metabolic capabilities. Prokaryotes are single-celled organisms. Do NOT have true nucleus or organelles. Most have circular or “looped” DNA lack much of the internal membranous compartmentalization Mainly unicellular organisms Prokaryotes are divided into two major domains : Archeabacteria (Greek arche-, “origin”): most inhabit extreme environments—salt lakes, hot springs, highly acidic bogs, and the ocean depths. It includes: Methanogens (oxygen-free milieus) Halophiles (require high concentrations of salt) Thermophiles (live in hot regions, 80oC, in a pH< 2) Eubacteria (true bacteria): inhabit soils, surface waters, and the tissues of other living or decaying organisms. Most of the well studied bacteria, including Escherichia coli, are eubacteria.",
+"not_required": false
+},
+{
+"page": 168,
+"title": "Components of Bacterial Cell",
+"text": "Components of Bacterial Cell Structure Composition Function Cell wall Carbohydrate + protein Mechanical support Cell membrane Lipid + protein Permeability barrier Nucleoid DNA + protein Genetic information Ribosomes RNA + protein Protein synthesis Pili Protein Adhesion, conjugation Flagella Protein Motility Cytoplasm Aqueous solution Site of metabolism",
+"not_required": false
+},
+{
+"page": 169,
+"title": "Prokaryotic Cells",
+"text": "Prokaryotic Cells Prokaryotes have different shapes: - Rode-like (Bacillus) - Round (Coccus) - Thread-like (Spirillum) The typical model of prokaryotes has: - cell wall (capsule or pili), - cell membrane, - nucleoid region, Contains a single, simple, long circular DNA. - Ribosomes (site of protein synthesis) - Flagella (for movement) Bacillus- Coccus- Spirillum-",
+"not_required": false
+},
+{
+"page": 170,
+"title": "The Cytosol Is Very Crowded",
+"text": "The Cytosol Is Very Crowded Translated peptide Folded proteins",
+"not_required": false
+},
+{
+"page": 171,
+"title": "Eukaryotic Cells",
+"text": "Eukaryotic Cells • Eukaryotes are found in Animal, Plant, Protists, and Fungi kingdoms • Few eukaryotes are single-cell but the majority are multicellular organisms • So, not all unicellular organisms are eukaryotes because bacteria are unicellular prokaryotic organisms • On contrary, all multicellular organisms are eukaryotes • Eukaryotic cells are complex cells (different sizes, shapes, and structures) and specialized but they all have: • Membrane-bound nucleus which contains the cell’s genetic material; DNA • Organelles, each is surrounded by a membrane or two like lysosome, mitochondria, chloroplast and other membranous structures like Golgi bodies, endoplasmic reticulum,, etc • Eukaryotic DNA is organized in linear structures (chromosomes), associated with proteins (histones)",
+"not_required": false
+},
+{
+"page": 172,
+"title": "Eukaryotic Cells",
+"text": "Eukaryotic Cells",
+"not_required": false
+},
+{
+"page": 173,
+"title": "Eukaryotic Cells",
+"text": "Eukaryotic Cells - The animal cell is surrounded by lipid bilayer plasma membrane. - The content inside the plasma membrane is called protoplasm. It contains many organelles and subcellular structures as: • Nucleus: contain the genetic materials and surrounded by porous nuclear membrane. It contains liquid called neucleoplasm. • Ribosome: the site of protein synthesis. It is a group of protein subunits and ribosomal RNA. • Mitochondria: the site of energy production. It is a double –walled organelle having many enzymes for energy production (The Power House). The inner membrane is highly folded to increase the area of energy production. The number of mitochondria increases as the energy needs increases. • Lysosome: the site of removal of cell degraded waste substances. It contains many digestive enzymes and it is known as suicide bag as it burst and its contents release to lyse the cell when the cell die. • Golgi Bodies: a membranous structure. It packages proteins into membrane-bound vesicles inside the cell before the vesicles are sent to their destination. • Endoplasmic reticulum (ER); a network of membranes that may carry ribosomes or not. It share in the synthesis and export of proteins and membrane lipids. • Centrosome: It presents only in animal cells and serves as the main microtubule organizing center of the animal cell as well as a regulator of cell-cycle progression",
+"not_required": false
+},
+{
+"page": 174,
+"title": "Characteristic",
+"text": "Characteristic Eukaryotic Cells Prokaryotic Cells Nucleus Present, membrane-bound nucleus containing DNA Absent, DNA is present in the nucleoid region Size Generally larger (10-100 m) Generally smaller (1-10 m) Membrane-bound Organelles Present, such as mitochondria, endoplasmic reticulum, Golgi apparatus, etc. Mostly absent, few membrane- bound structures like ribosomes Cell Wall Present in plant cells (cellulose) and some fungi (chitin) Present, made of peptidoglycan in bacteria Ribosomes Larger (80S), found both free in cytoplasm and bound to ER Smaller (70S), found freely in cytoplasm Flagella Complex, composed of microtubules Simple, composed of flagellin protein Reproduction Mitosis/meiosis (sexual or asexual) Binary fission (asexual) Examples Animal cells, plant cells, fungi cells Bacteria (e.g., E. coli), archaea",
+"not_required": false
+},
+{
+"page": 175,
+"title": "Organelles",
+"text": "Organelles Eukaryotic cells have specialized membrane-bound structures called organelles that carry out particular functions for the cell. Organelles include the nucleus, endoplasmic reticulum, Golgi apparatus, lysosomes, microbodies, vacuoles, mitochondria, and chloroplasts. The lipid bilayer membranes that surround organelles also regulate and partition the flow of material into and out of these compartments, just as the plasma membrane does for the cell with its exterior environment.",
+"not_required": false
+},
+{
+"page": 176,
+"title": "Generic Plant Cell",
+"text": "Generic Plant Cell Plant cells are larger than animal cells and have some similarities with animal cells and differences in some specific plant structures like: Organelles that present in plant cells but not in animal cells: - External cell wall - Chloroplast (for photosynthesis) - Vacuoles (instead of lysosomes) - Starch granules - Thylakoids for ATP synthesis and - Glyoxysome for glyoxylate cycle - It DOESN’T have centrosome",
+"not_required": false
+},
+{
+"page": 177,
+"title": "Animal and Plant Cells",
+"text": "Animal and Plant Cells Contain Unique Components",
+"not_required": false
+},
+{
+"page": 178,
+"title": "Animal and Plant Cells",
+"text": "Animal and Plant Cells Contain Unique Components",
+"not_required": false
+},
+{
+"page": 179,
+"title": "Animal and Plant Cells",
+"text": "Animal and Plant Cells Contain Unique Components",
+"not_required": false
+},
+{
+"page": 180,
+"title": "Cytoplasm and Cytoskeleton",
+"text": "Cytoplasm and Cytoskeleton •Cytoplasm is a highly viscous solution where many reactions take place. •Cytoskeleton consists of microtubules, actin filaments, and intermediate filaments. • cellular shape and division • intracellular organization • intracellular transport paths • cellular mobility",
+"not_required": false
+},
+{
+"page": 181,
+"title": "Cytoplasm",
+"text": "Cytoplasm It is the extranuclear protoplasm of eukaryotic cells. Cytoplasm a) cytosol b) granules c) intracellular membranous organelles. a) Cytosol: • It is the aqueous phase of the cytoplasm with its dissolved solutes exclude the organelles.",
+"not_required": false
+},
+{
+"page": 182,
+"title": "• It is not a simple diluted aqueous solution but has a gel-like consistency.",
+"text": "• It is not a simple diluted aqueous solution but has a gel-like consistency. Dissolved solutes in the cytosol: e.g. enzymes building block biomolecules proteins metabolites mineral ions",
+"not_required": false
+},
+{
+"page": 183,
+"title": "• All components of the cytosol are maintained in a certain constant concentration",
+"text": "• All components of the cytosol are maintained in a certain constant concentration through different transport processes that occur across the plasma membrane. b) Particles and granules i) Free ribosomes: • Supramolecular complex particles. • Site of protein synthesis ii) Granules: • Starch granules • Glycogen granules • Fat globule Potato Cells under the microscope",
+"not_required": false
+},
+{
+"page": 184,
+"title": "c) Intracellular membranous organelles",
+"text": "c) Intracellular membranous organelles 1) Nucleus 2) Endoplasmic reticulum 3) Golgi apparatus 4) Mitochondria 5) Peroxisomes 6) Lysosomes 7) Chloroplasts (in plants)",
+"not_required": false
+},
+{
+"page": 185,
+"title": "videos",
+"text": "videos Cell Biology | Cell Structure & Function ESM mins) https://www.youtube.com/watch?v=t5DvF5OVr1Y Cell Structure and Function (10 mins) https://www.youtube.com/watch?v=g4L_QO4WKtM",
+"not_required": false
+},
+{
+"page": 186,
+"title": "Cell membrane",
+"text": "Cell membrane • Biological membranes are sheet–like structures that are composed of lipid and protein molecules held together by non-covalent interactions. • The membrane is a barrier to prevent the contents of the cell from escaping and mixing with the surrounding medium. • Membranes are flexible, self-sealing, and selectively permeable to polar solutes",
+"not_required": false
+},
+{
+"page": 187,
+"title": "• Their flexibility permits the shape changes that accompany cell growth and",
+"text": "• Their flexibility permits the shape changes that accompany cell growth and movement (such as amoeboid movement). • With their ability to break and reseal, two membranes can fuse, as in exocytosis, or a single membrane-enclosed compartment can undergo fission to yield two sealed compartments, as in endocytosis or cell division, without creating gross leaks through cellular surfaces.",
+"not_required": false
+},
+{
+"page": 188,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 189,
+"title": "Structure of cell membrane",
+"text": "Structure of cell membrane Cell membrane composed of: a) lipid bilayer b) protein c) carbohydrates in a small ratio",
+"not_required": false
+},
+{
+"page": 190,
+"title": "• Each Type of Membrane Has Characteristic Lipids and Proteins",
+"text": "• Each Type of Membrane Has Characteristic Lipids and Proteins • The relative proportions of protein and lipid vary with the type of membrane reflecting the diversity of biological roles Certain neurons have a myelin sheath, an extended plasma membrane that wraps around the cell many times and acts as a passive electrical insulator. The myelin sheath consists primarily of lipids The plasma membranes of bacteria and the membranes of mitochondria and chloroplasts, the sites of many enzyme-catalyzed processes, contain more protein than lipid • The functional specialization of each membrane type is reflected in its unique lipid composition Plasma membranes, for example, are enriched in cholesterol mitochondria has low cholesterol and high cardiolipin. Cardiolipin is essential to the function of certain proteins of the inner mitochondrial membrane",
+"not_required": false
+},
+{
+"page": 191,
+"title": "Fundamental Properties of Biological Membranes",
+"text": "Fundamental Properties of Biological Membranes (1) Membranes are impermeable to most polar or charged solutes but permeable to nonpolar compounds",
+"not_required": false
+},
+{
+"page": 192,
+"title": "Fundamental Properties of Biological Membranes",
+"text": "Fundamental Properties of Biological Membranes (2) Membranes appear as trilaminar when viewed in cross-section with the electron microscope",
+"not_required": false
+},
+{
+"page": 193,
+"title": "Fundamental Properties of Biological Membranes",
+"text": "Fundamental Properties of Biological Membranes (3) The fluid mosaic model explains various observations regarding the structure of functional cell membrane",
+"not_required": false
+},
+{
+"page": 194,
+"title": "Fluid mosaic model",
+"text": "Fluid mosaic model a) Lipid bilayer: The most abundant lipids in the cell membrane are the phospholipids. The phospholipids are amphipathic. The lipid bilayer is arranged in which the non-polar (hydrophobic tail) towards the interior and the polar (hydrophilic heads) towards the surface.",
+"not_required": false
+},
+{
+"page": 195,
+"title": "b) Protein: There are two types",
+"text": "b) Protein: There are two types 1) Integral proteins (intrinsic proteins) 2) Peripheral proteins (extrinsic proteins) Integral proteins: • They are tightly bound within the membrane. • They are embedded in the membrane. • They are large molecules extend across the lipid bilayer and protrude from both surfaces of the membrane. • Most of the integral proteins act as channels.",
+"not_required": false
+},
+{
+"page": 196,
+"title": "Peripheral proteins:",
+"text": "Peripheral proteins: • Loosely attached to the membrane surface. • Not penetrate the membrane. • They are almost entirely in the inner surface (cytoplasmic surface). • Most of them act as enzymes.",
+"not_required": false
+},
+{
+"page": 197,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 198,
+"title": "c) carbohydrates:",
+"text": "c) carbohydrates: Membranes also contain carbohydrates in a small ratio (2-10 %) that are linked to lipids (form glycolipids) and proteins (form glycoproteins). They found on the extracellular side of the plasma membrane.",
+"not_required": false
+},
+{
+"page": 199,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 200,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 201,
+"title": "Chapter 4: The Cell",
+"text": "Chapter 4: The Cell Part II",
+"not_required": false
+},
+{
+"page": 202,
+"title": "Nucleus",
+"text": "Nucleus It is found in eukaryotes Most functions of the cell are controlled by the nucleus. Functions: Brain of the cell. Large round structure located inside the cytoplasm. It contains genetic material (DNA). Since regulation of gene expression takes place in the nucleus, it is commonly called the control center of the cell. It is composed of: Nuclear membrane containing nuclear pores Nucleoplasm Nucleolus Chromatin",
+"not_required": false
+},
+{
+"page": 203,
+"title": "Nucleus is one of the largest organelles of the cell is the",
+"text": "Nucleus is one of the largest organelles of the cell is the nucleus . The nucleus is the site in which genes in DNA are read to produce messenger RNA (transcription), mRNA is spliced, and the DNA genome is replicated when the cell divides. Other activities such as glycolysis and protein synthesis are excluded from the nucleus. Nucleus (i)",
+"not_required": false
+},
+{
+"page": 204,
+"title": "The nucleus is surrounded by a two-layer nuclear membrane",
+"text": "The nucleus is surrounded by a two-layer nuclear membrane (or nuclear envelope) that maintains a nuclear environment distinct from that of the cytoplasm. Nuclear pores in this membrane allow selective two-way exchange of materials between the nucleus and cytoplasm, importing some proteins into the nucleus that are involved in transcription, mRNA splicing, and DNA replication, and keeping out other factors such as those involved in glycolysis and translation Nucleus (ii)",
+"not_required": false
+},
+{
+"page": 205,
+"title": "The nucleus contains the DNA genome complexed with",
+"text": "The nucleus contains the DNA genome complexed with proteins called histones involved in packaging DNA and regulating access to genes. DNA packaged with histones is called chromatin and forms chromosomes, the highest level of structure in the genome, in which each chromosome contains a fully packaged and immensely long molecule of DNA containing many different genes. Nucleus (iii)",
+"not_required": false
+},
+{
+"page": 206,
+"title": "Nucleolus",
+"text": "Nucleolus It is a dense part of the nucleus. It is the largest structure in the nucleus of eukaryotic cells. It is best known as the site of ribosome biogenesis. Site where DNA is concentrated.",
+"not_required": false
+},
+{
+"page": 207,
+"title": "The nucleolus is a round dark body not surrounded by membranes located",
+"text": "The nucleolus is a round dark body not surrounded by membranes located inside the nucleus of a eukaryotic cell (nucleus contain one or more). The nucleolus is where the parts of the different chromosomes carrying genes that encode ribosomal RNAs cluster together. Ribosomal RNAs are synthesized and combine with proteins to form ribosomes, the cell s protein-synthesizing machines. Ribosomal RNAs play both structural and catalytic roles in the ribosome. 7",
+"not_required": false
+},
+{
+"page": 208,
+"title": "Why have nuclear pores at all?",
+"text": "Why have nuclear pores at all? What materials can pass through the nuclear envelope? What materials are retained? What is in the nucleolus? What molecules are in chromatin",
+"not_required": false
+},
+{
+"page": 209,
+"title": "Nuclear membrane",
+"text": "Nuclear membrane The nuclear membrane (envelope) consists of lipid bilayer (a double layer membrane) , inner and outer membrane region, in between these two regions is a perinuclear space. Throughout the entire membrane are small openings called nuclear pores that allow materials to move in and out. The outer membrane is connected to the membrane of the endoplasmic reticulum.",
+"not_required": false
+},
+{
+"page": 210,
+"title": "Nuclear pores",
+"text": "Nuclear pores Are protein complexes that extend across the nuclear membrane. These proteins help transport biomolecules such as RNA, ribosomal units and polymerase between the nucleoplasm and the cytoplasm",
+"not_required": false
+},
+{
+"page": 211,
+"title": "Nucleoplasm",
+"text": "Nucleoplasm It is the liquid that exists inside the nucleus. It can be called nucleoplasm, karyoplasm, or nucleus sap. is covered by a network of intermediate filaments that extend throughout the entire nucleus. This network of filaments, called nuclear lamina, helps stabilize the structure of the nucleus and is involved in gene expression. The nucleoplasm includes the chromosomes and nucleolus. Many substances such as nucleotides (necessary for purposes such as the replication of DNA) and enzymes (which direct activities that take place in the nucleus) are dissolved in the nucleoplasm.",
+"not_required": false
+},
+{
+"page": 212,
+"title": "Chromosomes",
+"text": "Chromosomes Long thread-like structures found in the nucleus of the cell. Contain hereditary information. Genes are hereditary units made up of DNA.",
+"not_required": false
+},
+{
+"page": 213,
+"title": "Chromosome packaging",
+"text": "Chromosome packaging A typical eukaryotic chromosome contains 1 to 20 cm of DNA. During metaphase of meiosis/mitosis, this DNA is packaged into a chromosome with a length of only 1 to 10 Pm (a condensation of almost 104-fold in length from the naked DNA molecule).",
+"not_required": false
+},
+{
+"page": 214,
+"title": "Chromatin",
+"text": "Chromatin Chromatin is a complex of macromolecules found in cells, consisting of DNA, protein, and RNA. The primary functions of chromatin are 1) to package DNA into a more compact, denser shape, 2) to reinforce the DNA macromolecule to allow mitosis, 3) to prevent DNA damage, and 4) to control gene expression and DNA replication. Chromatin is only found in eukaryotic cells. The primary protein components of animal chromatin are: histones: which the DNA is wrapped around..",
+"not_required": false
+},
+{
+"page": 215,
+"title": "There are three levels of chromatin organization:",
+"text": "There are three levels of chromatin organization: Nucleosomes, DNA wrap around histone proteins forming a bead-like structure (euchromatin). Multiple histones wrap into a 30 nm fibre consisting of nucleosome arrays (heterochromatin). Higher-level DNA packaging of the 300-1400 nm fiber.",
+"not_required": false
+},
+{
+"page": 216,
+"title": "Nucloesome",
+"text": "Nucloesome - nucleosome contains histones (2 of each H2A, H2B, H3 and H4, and one H1) - the diameter of nucleosome (bead) is 11nm. Solenoid - the nucleosome is supercoiled and organised into a solenoid structure, with 6-7 nucleosomes per turn. - H1 stabilize the structure of solenoid. - the supercoiling produces a fibre of approximately 30nm in diameter. Chromosome packaging",
+"not_required": false
+},
+{
+"page": 217,
+"title": "Helical Supercoils",
+"text": "Helical Supercoils",
+"not_required": false
+},
+{
+"page": 218,
+"title": "Higher order folding of chromatin into chromosomes",
+"text": "Higher order folding of chromatin into chromosomes",
+"not_required": false
+},
+{
+"page": 219,
+"title": "Questions",
+"text": "Questions Where is chromatin located? In the nucleus. Where is DNA located? In chromatin. What does DNA do? In controls the activities in the cell. The shape of chromatin changes when a cell begins to divide. When a cell begins to divide the chromatin coils and takes the form of chromosomes.",
+"not_required": false
+},
+{
+"page": 220,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 221,
+"title": "The endoplasmic reticulum is a network of folded membranes that form",
+"text": "The endoplasmic reticulum is a network of folded membranes that form channels through the cytoplasm and sacs called cisternae. Cisternae serve as channels for the transport of various products through the cell, usually to its exterior. The ER membrane separates the internal compartments of the ER, called the cisternal space from the cytosol. The ER often occupies most of the cytoplasm of eukaryotic cells. Endoplasmic reticulum forms 30-60 % of the total membrane in a cell.",
+"not_required": false
+},
+{
+"page": 222,
+"title": "The ER appears to arise from the outer membrane of the nuclear",
+"text": "The ER appears to arise from the outer membrane of the nuclear envelope by out folding, or from the plasma membrane by folding. The membrane of the ER is composed of two layers of phospholipid molecules sandwiched by two layers of protein molecules.",
+"not_required": false
+},
+{
+"page": 223,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 224,
+"title": "Structure of the ER",
+"text": "Structure of the ER Rough Smooth",
+"not_required": false
+},
+{
+"page": 225,
+"title": "The ER has crucial roles in cell homeostasis and survival, which include",
+"text": "The ER has crucial roles in cell homeostasis and survival, which include protein folding, lipid biosynthesis, and calcium and redox homeostasis. The endoplasmic reticulum is of two types: Smooth Endoplasmic Reticulum (SER) Rough endoplasmic reticulum (RER)",
+"not_required": false
+},
+{
+"page": 226,
+"title": "It is an arrangement of tubules, vesicles and sacs.",
+"text": "It is an arrangement of tubules, vesicles and sacs. The size and structure of the SER varies between the cells. There are no ribosome s attached to the membrane surface. The network of the SER allows there to be enough surface area for the action or storage of key enzymes or the products of the enzymes. The SER is characteristic of cells in which synthesis of non-protein substances takes place. Smooth ER",
+"not_required": false
+},
+{
+"page": 227,
+"title": "The smooth ER of various cell types function in drivers of metabolic processes:",
+"text": "The smooth ER of various cell types function in drivers of metabolic processes: 1) Synthesis of lipids: Enzymes of smooth ER are important for the synthesis of lipids including phospholipids and steroids (e.g. steroid hormones). 2) Smooth ER has a role in carbohydrate metabolism: Liver cells store carbohydrate in the form of glycogen. The smooth endoplasmic reticulum also contains the enzyme glucose-6- phosphatase, which converts glucose-6-phosphate to glucose, a step in gluconeogenesis. Smooth ER: Functions",
+"not_required": false
+},
+{
+"page": 228,
+"title": "3) Detoxification of drugs and poisons:",
+"text": "3) Detoxification of drugs and poisons: Enzymes of smooth ER help detoxify drugs and poisons, especially in liver cells. 4) Specialized function of smooth ER in muscle cells: The ER membrane pumps calcium ions from the cytosol into the cisternal space. When a muscle cell is stimulated by a nerve impulse, calcium rushes back across the ER membrane into the cytosol and triggers contraction of the muscle cell.",
+"not_required": false
+},
+{
+"page": 229,
+"title": "The surface of the RER is studded with ribosomes, giving it a rough",
+"text": "The surface of the RER is studded with ribosomes, giving it a rough appearance. It mainly consists of cisternae. Which is located near and continuous with the outer layer of the nuclear envelope. RER is very important in the synthesis and packaging of proteins. Rough ER",
+"not_required": false
+},
+{
+"page": 230,
+"title": "The ribosomes bound to the RER at any one time are not a stable part of this",
+"text": "The ribosomes bound to the RER at any one time are not a stable part of this organelles structure. Because ribosomes are constantly being bound and released from the membranes. Ribosomes only binds to the RER once a specific protein-nucleic acid complex forms in the cytosol. The ribosomes that become attached to the endoplasmic reticulum synthesize all trans membrane proteins. And synthesize most secreted proteins that are stored in the Golgi apparatus, lysosomes, and endosomes.",
+"not_required": false
+},
+{
+"page": 231,
+"title": "Rough ER and the synthesis of secretory proteins:",
+"text": "Rough ER and the synthesis of secretory proteins: The ribosomes that are attached to the rough ER are engaged in the biosynthesis of proteins that are to be temporarily stored or transported out of the cell. Many types of specialized cells secrete proteins produced by ribosomes attached to rough ER. e.g. certain cells in the pancreas secrete the protein insulin (a hormone) into the blood stream. Rough ER: Functions",
+"not_required": false
+},
+{
+"page": 232,
+"title": "The endomembrane system regulates protein traffic",
+"text": "The endomembrane system regulates protein traffic and performs metabolic functions in the cell Endoplasmic reticulum A system of membranes forming channels within the cytoplasm Function: Assists in the production, processing, and transport of material Smooth ER lacks ribosomes Involved in synthesis of lipids, metabolism of carbohydrates, and detoxification of poisons Rough ER Has attached ribosomes Makes proteins and phospholipids which are released by a vesicle Smooth ER Rough ER Nuclear envelope Rough ER Smooth ER ER lumen 200 nm",
+"not_required": false
+},
+{
+"page": 233,
+"title": "As a polypeptide chain grows from a bound ribosome",
+"text": "As a polypeptide chain grows from a bound ribosome it passes into the cisternal space . As it enters the cisternal space, the new protein folds into its native conformation. As secretory protein formed, it departs from the ER in transport vesicle.",
+"not_required": false
+},
+{
+"page": 234,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 235,
+"title": "The lumen of the ER is the major site for proper protein folding",
+"text": "The lumen of the ER is the major site for proper protein folding and contains molecular chaperones and folding enzymes Only properly folded proteins are exported to the Golgi complex, while incompletely folded proteins are retained in the ER to complete the folding process or are delivered to the cytosol to undergo endoplasmic reticulum associated degradation.",
+"not_required": false
+},
+{
+"page": 236,
+"title": "Mitochondria",
+"text": "Mitochondria y Tiny, double-membrane organelles that transfer ENERGY from organic molecules to ATP. y Functions in Cellular Respiration. y ATP powers most of the cell s chemical reactions. y Found in large amounts in muscle cells and cells requiring ENERGY. y Function: Powerhouse of the cell. What types of cells you expect to have more mitochondria? why More active cells like muscle cells because they need more energy.",
+"not_required": false
+},
+{
+"page": 237,
+"title": "What are mitochondria?",
+"text": "What are mitochondria? An intracellular organelle. There are 100 to 1000s of mitochondria/cell. All mitochondria come from the mother. Mitochondria have their own DNA. Found in all cell types, except the RBC. Major functions of mitochondria: 1. Makes energy in the form of ATP. 2. Programmed cell death (apoptosis).",
+"not_required": false
+},
+{
+"page": 238,
+"title": "These structures vary widely in size, shape, number and location, depending on the",
+"text": "These structures vary widely in size, shape, number and location, depending on the species of cell. They have a diameter of about 1 P close to the size of bacterial cells. In each liver cell of the rat there are perhaps 1000 mitochondria. Some types of eukaryotic cells, e.g., sperm cells or yeast cells, contain only a few very large mitochondria whereas others, e.g., egg cells contain many thousands. They are able to regenerate themselves without the whole cell undergoing division.",
+"not_required": false
+},
+{
+"page": 239,
+"title": "How many membranes? Why?",
+"text": "How many membranes? Why? What cells would have high numbers of mitochondria? What do mito. have to do with cloning? What is the current theory on mito. origin?",
+"not_required": false
+},
+{
+"page": 240,
+"title": "Mitochondria are sites of aerobic respiration within the cell and are important",
+"text": "Mitochondria are sites of aerobic respiration within the cell and are important suppliers of energy. Each mitochondrion has an outer and inner phospholipid bilayer membrane. The outer membrane has many pores and acts as a sieve, allowing molecules through on the basis of their size. The area between the inner and outer membranes is known as the intermembrane space. The inner membrane has many convolutions called cristae , as well as a high protein content that includes the proteins of the electron transport chain. The area bounded by the inner membrane is known as the mitochondrial matrix and is the site of many of the reactions in cell respiration, including electron transport, the Krebs cycle, and ATP production.",
+"not_required": false
+},
+{
+"page": 241,
+"title": "Mitochondria are somewhat unusual in that they are",
+"text": "Mitochondria are somewhat unusual in that they are semiautonomous; They contain their own circular DNA and ribosomes, which enable them to produce some of their own proteins, and they self-replicate through binary fission. They are believed to have developed from early prokaryotic cells that evolved a symbiotic relationship with the ancestors of eukaryotes and still retain vestiges of this earlier independent life. This hypothesis for the evolution of the eukaryotic cell is called the endosymbiotic theory.",
+"not_required": false
+},
+{
+"page": 242,
+"title": "Lysosomes",
+"text": "Lysosomes How many membranes? Where are lysosomes formed? Contain what? Describe the internal environment of a lysosome. List three major functions. What is the relationship between Tay Sachs disease and lysosomes?",
+"not_required": false
+},
+{
+"page": 243,
+"title": "Lysosomes",
+"text": "Lysosomes Internal sacs. It is a membranous sac bound by single membrane and contain hydrolytic enzymes that can hydrolyze macromolecules like proteins, fats, polysaccharides, and nucleic acids Internal pH about 5 (very acidic) Responsible for degrading cell components that have become obsolete for cell or organism digestive system of cells. Originate by budding from Golgi based on sorting of mannose-6-phosphate tags on proteins Compartmentalization is essential: Failure can lead to many known disease states that result from waste accumulation in the organelle",
+"not_required": false
+},
+{
+"page": 244,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 245,
+"title": "Lysosomes contain hydrolytic enzymes involved in intracellular",
+"text": "Lysosomes contain hydrolytic enzymes involved in intracellular digestion, degrading proteins and structures that are worn out or not in use. Maximally effective at a pH of 5, these enzymes are enclosed within the lysosome, which has an acidic environment distinct from the neutral pH of the cytosol (the fluid portion of the cytoplasm). Lysosomes fuse with endocytic vacuoles, breaking down material ingested by the cells. They also aid in renewing a cell s own components by breaking them down and releasing their molecular building blocks into the cytosol for reuse. Lysosomes: Functions",
+"not_required": false
+},
+{
+"page": 246,
+"title": "contain a mixture of some 40 types of digestive enzymes, all with",
+"text": "contain a mixture of some 40 types of digestive enzymes, all with optimum activity at about pH 5. Lysosomal enzymes are synthesized in the endoplasmic reticulum (ER), are transported to the Golgi apparatus, and are tagged for lysosomes by the addition of mannose-6-phosphate label. this acid pH is maintained in lysosomes, as in endosomes, by proton pumps in the membrane. membrane of the lysosome is resistant to action of its own digestive enzymes due to the extensive glycosylation of the proteins on the lumenal side of the membrane. Lysosomes: Functions",
+"not_required": false
+},
+{
+"page": 247,
+"title": "Nulceases",
+"text": "Nulceases Nucleases hydrolyse nucleic acids into nitrogen bases, phosphates and sugars. The nucleases are of two types namely deoxyribonuclease and ribonuclease. Proteases Proteases hydrolyse proteins into amino acid residues. Glycosidases Glycosidases hydrolyse glycosidic bonds of polysaccharides into monosaccharides. Lysosomes: Enzymes",
+"not_required": false
+},
+{
+"page": 248,
+"title": "Lipases",
+"text": "Lipases Lipases hydrolyze lipids into fatty acids and alcohol. Phosphatases Phosphatases release phosphates from organic compounds with phosphates. Sulphatases Sulphatases release sulphates from the organic compounds with sulphate.",
+"not_required": false
+},
+{
+"page": 249,
+"title": "Endocytosis/Exocytosis",
+"text": "Endocytosis/Exocytosis Some types of cell can engulf another cell by phagocytosis; this forms a food vacuole pinocytosis; exocytosis A lysosome fuses with the food vacuole and digests the molecules. Lysosomes also use enzymes to recycle the cell s own organelles and macromolecules, a process called autophagy",
+"not_required": false
+},
+{
+"page": 250,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 251,
+"title": "Fig. 6-14a",
+"text": "Fig. 6-14a Nucleus 1 m Lysosome Lysosome Digestive enzymes Plasma membrane Food vacuole Digestion (a) Phagocytosis",
+"not_required": false
+},
+{
+"page": 252,
+"title": "Fig. 6-14b",
+"text": "Fig. 6-14b Vesicle containing two damaged organelles Mitochondrion fragment Peroxisome fragment Peroxisome Lysosome Digestion Mitochondrion Vesicle (b) Autophagy 1 m",
+"not_required": false
+},
+{
+"page": 253,
+"title": "The Golgi Apparatus:",
+"text": "The Golgi Apparatus: Shipping and Receiving Center The Golgi apparatus consists of flattened membranous sacs called cisternae Functions of the Golgi apparatus: Modifies products of the ER Manufactures certain macromolecules Sorts and packages materials into transport vesicles",
+"not_required": false
+},
+{
+"page": 254,
+"title": "Golgi Apparatus",
+"text": "Golgi Apparatus Structure: Golgi bodies are formed when small sac like pieces of membrane are pinched away from the cell. Golgi stack has two poles: a) Cis face (receiving side of Golgi apparatus - receive vesicles containing ER products) b) Trans face (shipping side of Golgi apparatus) Function: purpose in the cell are to prepare and store chemical products produced in the cell, and then to secrete these outside the cell.",
+"not_required": false
+},
+{
+"page": 255,
+"title": "Fig. 6-13",
+"text": "Fig. 6-13 cis face ( receiving side of Golgi apparatus) Cisternae trans face ( shipping side of Golgi apparatus) TEM of Golgi apparatus 0.1 m",
+"not_required": false
+},
+{
+"page": 256,
+"title": "The Golgi is a stack of membrane-enclosed sacs. It receives vesicles",
+"text": "The Golgi is a stack of membrane-enclosed sacs. It receives vesicles and their contents from the ER and modifies proteins (through glycosylation, the process of modifying proteins with carbohydrate chains, for example). Next, it repackages them into vesicles and ships the vesicles to their next stop, such as lysosomes, or the plasma membrane. In cells that are very active in the secretion of proteins, the Golgi is particularly active in the distribution of newly synthesized material to the cell surface. Secretory vesicles, produced by the Golgi, release their contents to the cell s exterior by the process of exocytosis.",
+"not_required": false
+},
+{
+"page": 257,
+"title": "Golgi Apparatus",
+"text": "Golgi Apparatus In the endoplasmic reticulum, proteins synthesized by ribosomes are sent through the canals of the ER, where they meet up with the Golgi bodies. The proteins are then packaged in vesicles. The membranes of these vesicles are then able to bond with the cell membrane, where their contents are secreted outside the cell. Proteins are not the only material packaged in the Golgi bodies. A portion of materials in the wall of a plant cell are assembled in the Golgi bodies.",
+"not_required": false
+},
+{
+"page": 258,
+"title": null,
+"text": "",
+"not_required": false
+},
+{
+"page": 259,
+"title": "Golgi Apparatus",
+"text": "Golgi Apparatus It appears like sets of flattened discs, usually near nucleus and SER Involved in protein processing and trafficking to other organelles (e.g., lysosomes, Plasma Membrane) addition/modification of carbohydrate moieties on proteins or lipids Also involved in formation (biogenesis) of lysosomes, secretory vesicles (hormones, blood plasma proteins, digestive enzymes)",
+"not_required": false
+}
+]
